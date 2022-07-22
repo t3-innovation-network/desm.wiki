@@ -24,7 +24,7 @@ To create a new configuration profile, click the "Add a Configuration Profile" b
 
 Enter the profile name, description, and if desired, manually update the created and updated date fields.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180469892-c3cd2fbe-0d92-488b-90db-975d58059d00.png) </kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180470525-f30904f5-615a-4d33-be8c-8907e6995af9.png)</kbd>
 
 
 
