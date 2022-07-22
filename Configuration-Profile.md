@@ -42,4 +42,17 @@ The list of predicates found in the SKOS file will be displayed beneath the URL.
 
 Click "Next"
 
+## Step 3: Enter the Abstract Classes
+
+Enter the file name, version, and description.  Then enter the URL of the origin file.  The URL should point to a valid SKOS file containing the abstract classes for the profile.  
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180477359-c62ef287-58b2-4f5b-8f9c-899a15950e04.png)</kbd>
+
+After entering the URL of the origin, click the "Fetch" button to retrieve the list of abstract classes.
+
+The list of abstract classes found in the SKOS file will be displayed beneath the URL.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180477680-9a726fb1-1345-47bb-a923-90b1b2551ef3.png)</kbd>
+
+
 
