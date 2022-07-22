@@ -15,3 +15,6 @@ To view the individual profiles, click the Configuration Profiles icon on the le
 A list of all configuration profiles in the system will be displayed.  Users can click on an individual profile to view the setup details.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180466768-2f29d09d-7d8f-4825-99b1-297867cc966a.png)</kbd>
+
+# Creating a New Configuration Profile
+
