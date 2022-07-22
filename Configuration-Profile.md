@@ -85,3 +85,6 @@ Repeat the steps below for each DSO that will be using the configuration profile
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180504468-f3399be7-65d4-4d16-a52e-fa794e962cbd.png)</kbd>
 
+## Step 5: Completing the Profile
+
+As soon as all required fields have been filled out, the status of the profile should automatically change from "Incomplete" to "Complete".  
