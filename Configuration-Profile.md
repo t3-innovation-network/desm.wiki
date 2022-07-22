@@ -111,3 +111,8 @@ Select the "Activate" option from the dropdown menu:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180549007-4c84d269-3935-4c8b-a8aa-c1f91c192737.png)</kbd>
 
+Click "Confirm" on the prompt:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180558508-f1fe3a68-7ac4-4de6-b9ad-41de1a4d71e1.png)</kbd>
+
+The profile will be activated.  All agents (users) should receive emails allowing them to log in and begin uploading specifications and mapping.
