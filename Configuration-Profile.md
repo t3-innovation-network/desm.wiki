@@ -18,3 +18,8 @@ A list of all configuration profiles in the system will be displayed.  Users can
 
 # Creating a New Configuration Profile
 
+To create a new configuration profile, click the "Add a Configuration Profile" button at the bottom of the list of profiles:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180468843-8f8a20df-9c01-414c-b017-01edfe0713e9.png)</kbd>
+
+
