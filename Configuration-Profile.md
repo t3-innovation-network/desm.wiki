@@ -30,4 +30,9 @@ Enter the profile name, description, and if desired, manually update the created
 
 ## Step 2: Enter the Mapping Predicates
 
+Enter the file name, version, and description.  Then enter the URL of the origin file.  The URL should point to a valid SKOS file containing the mapping predicates for the profile.  
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180475714-27beed03-f2ea-4994-bf34-42c903533f5a.png)</kbd>
+
+After entering the URL of the origin, click the "Fetch" button to retrieve the list of predicates.
 
