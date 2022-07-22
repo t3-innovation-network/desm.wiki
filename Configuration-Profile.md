@@ -99,7 +99,7 @@ After entering in the agent's email address, the status automatically changes to
 
 **Note:** A profile that has been marked as "Complete" is not ready for use.  This simply means that there is sufficient information provided to create a configuration profile.  Activating the profile will create the profile and all users and DSOs.  See the section on Activating a Profile.
 
-## Step 6: Activating a Profile
+# Activating a Profile
 
 Profiles cannot be activated until they are marked as "Complete" (See the section on Completing a Profile).
 
@@ -108,6 +108,24 @@ To activate a completed profile, click on the "Configuration Profiles" menu item
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180543690-ef29ff27-914e-4dc9-8e81-0029e771d349.png)</kbd>
 
 Select the "Activate" option from the dropdown menu:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180549007-4c84d269-3935-4c8b-a8aa-c1f91c192737.png)</kbd>
+
+Click "Confirm" on the prompt:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180558508-f1fe3a68-7ac4-4de6-b9ad-41de1a4d71e1.png)</kbd>
+
+The profile will be activated.  All agents (users) should receive emails allowing them to log in and begin uploading specifications and mapping.
+
+# Deactivating a Profile
+
+Deactivating a profile disables all user logins and allows the system administrator to make changes to the profile.  To deactivate a profile, 
+
+To deactivate an active profile, click on the "Configuration Profiles" menu item on the left side of the screen, and then locate the desired profile.  Click on the three dots in the top right corner of the profile:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180562573-841dfac9-b914-4c1a-8694-6b2cd9b3cba0.png)</kbd>
+
+Select the "Deactivate" option from the dropdown menu:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180549007-4c84d269-3935-4c8b-a8aa-c1f91c192737.png)</kbd>
 
