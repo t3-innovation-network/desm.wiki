@@ -75,6 +75,13 @@ Repeat the steps below for each DSO that will be using the configuration profile
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180502134-db1c65c4-eb7c-4d50-a424-bbac39b97735.png)</kbd>
 
-2.  Click the blue "+" button to add a new user.
+2. Click the blue "+" button to add a new user.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180502533-b8598f76-fdb9-4bc6-9418-2e810feaab11.png)</kbd>
+
+3. Enter the user's full name and email address. Optionally enter the phone and GitHub handle.
+
+4. Click the "+" button to add additional users:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180504468-f3399be7-65d4-4d16-a52e-fa794e962cbd.png)</kbd>
+
