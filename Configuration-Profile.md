@@ -16,10 +16,16 @@ A list of all configuration profiles in the system will be displayed.  Users can
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180466768-2f29d09d-7d8f-4825-99b1-297867cc966a.png)</kbd>
 
-# Creating a New Configuration Profile
+# Creating a New Profile
 
 To create a new configuration profile, click the "Add a Configuration Profile" button at the bottom of the list of profiles:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180468843-8f8a20df-9c01-414c-b017-01edfe0713e9.png)</kbd>
+
+Enter the profile name, description, and if desired, manually update the created and updated date fields.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180469892-c3cd2fbe-0d92-488b-90db-975d58059d00.png) </kbd>
+
+
 
 
