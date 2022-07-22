@@ -85,7 +85,7 @@ Repeat the steps below for each DSO that will be using the configuration profile
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180504468-f3399be7-65d4-4d16-a52e-fa794e962cbd.png)</kbd>
 
-## Step 5: Completing the Profile
+## Step 5: Completing a Profile
 
 As soon as all required fields have been filled out, the status of the profile should automatically change from "Incomplete" to "Complete".  
 
@@ -98,4 +98,16 @@ After entering in the agent's email address, the status automatically changes to
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180523971-b7c42e53-7e27-430f-ace4-961b72cebe5a.png)</kbd>
 
 **Note:** A profile that has been marked as "Complete" is not ready for use.  This simply means that there is sufficient information provided to create a configuration profile.  Activating the profile will create the profile and all users and DSOs.  See the section on Activating a Profile.
+
+## Step 6: Activating a Profile
+
+Profiles cannot be activated until they are marked as "Complete" (See the section on Completing a Profile).
+
+To activate a completed profile, click on the "Configuration Profiles" menu item on the left side of the screen, and then locate the desired profile.  Click on the three dots in the top right corner of the profile:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180543690-ef29ff27-914e-4dc9-8e81-0029e771d349.png)</kbd>
+
+Select the "Activate" option from the dropdown menu:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180549007-4c84d269-3935-4c8b-a8aa-c1f91c192737.png)</kbd>
 
