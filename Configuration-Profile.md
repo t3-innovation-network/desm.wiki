@@ -127,10 +127,10 @@ To deactivate an active profile, click on the "Configuration Profiles" menu item
 
 Select the "Deactivate" option from the dropdown menu:
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180549007-4c84d269-3935-4c8b-a8aa-c1f91c192737.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180564005-90989f65-1bbe-4ca4-97c8-6fd8e7044f48.png)</kbd>
 
 Click "Confirm" on the prompt:
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180558508-f1fe3a68-7ac4-4de6-b9ad-41de1a4d71e1.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180564370-986317d3-6ec2-47db-afce-d952c454c4c7.png)</kbd>
 
-The profile will be activated.  All agents (users) should receive emails allowing them to log in and begin uploading specifications and mapping.
+The profile will be deactivated.  No users will be able to use the profile.
