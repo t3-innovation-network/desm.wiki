@@ -54,5 +54,18 @@ The list of abstract classes found in the SKOS file will be displayed beneath th
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180477680-9a726fb1-1345-47bb-a923-90b1b2551ef3.png)</kbd>
 
+Click "Next"
 
+## Step 4: Enter the DSOs
+
+Repeat the steps below for each DSO that will be using the configuration profile.
+
+### Add a New DSO
+1. Click the blue "+" button to add a new DSO.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180478651-c757a41a-f65e-41b0-9738-2adbd7fd8c86.png)</kbd>
+
+2. Note that the 3 round icons at the top of the screen are the navigation menu allowing the user to input general information about the DSO, create agents (users), and optionally add schema files. Hover over each icon to see which area it links to.  Enter the DSO name and the primary email address associated with the DSO. Optionally enter the description, home page URL, and standards page URL for the DSO.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180479437-8a814d6f-8b86-4a1d-9b8f-4ed60541b714.png)</kbd>
 
