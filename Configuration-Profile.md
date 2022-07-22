@@ -22,10 +22,12 @@ To create a new configuration profile, click the "Add a Configuration Profile" b
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180468843-8f8a20df-9c01-414c-b017-01edfe0713e9.png)</kbd>
 
-Enter the profile name, description, and if desired, manually update the created and updated date fields.
+## Step 1: Enter the General Information About the Profile
+
+Enter the profile name, description, and if desired, manually update the created and updated date fields. Click "Next".
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180470525-f30904f5-615a-4d33-be8c-8907e6995af9.png)</kbd>
 
-
+## Step 2: Enter the Mapping Predicates
 
 
