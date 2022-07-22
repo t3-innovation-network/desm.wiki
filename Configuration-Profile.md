@@ -88,3 +88,14 @@ Repeat the steps below for each DSO that will be using the configuration profile
 ## Step 5: Completing the Profile
 
 As soon as all required fields have been filled out, the status of the profile should automatically change from "Incomplete" to "Complete".  
+
+In the example below, the profile is marked "Incomplete" because the agent's email address is missing:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180521360-154292d8-8709-43cd-88ee-f54d8ebce532.png)</kbd>
+
+After entering in the agent's email address, the status automatically changes to "Complete" as shown below:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/180523971-b7c42e53-7e27-430f-ace4-961b72cebe5a.png)</kbd>
+
+**Note:** A profile that has been marked as "Complete" is not ready for use.  This simply means that there is sufficient information provided to create a configuration profile.  Activating the profile will create the profile and all users and DSOs.  See the section on Activating a Profile.
+
