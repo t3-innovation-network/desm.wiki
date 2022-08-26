@@ -22,7 +22,7 @@ On the following screen, fill in the information for the following fields:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187000877-09f9597c-fb9f-430b-88aa-aad4af1701da.png)</kbd>
 
-## 2.1.1 Selecting a domain
+### 2.1.1 Selecting a domain
 
 Next, select the domain that you are mapping your specification to.
 
@@ -35,9 +35,9 @@ In the image below, we have selected "Credential" as the domain we are mapping t
 
 The list of domains to be selected, depends on the configuration of the DESM which was set up by your system administrator.
 
-### Uploading a file
+### Selecting a file
 
-The tool supports RDF, JSON, XML or JSONLD formats. The user can either upload a single file or multiple at once. Each time the `browse` button is clicked, the already attached files are replaced by the new ones.
+The tool supports CSV, RDF, JSON, XML or JSON-LD formats. The user can either upload a single file or multiple at once. Each time the `browse` button is clicked, the already attached files are replaced by the new ones.
 
 Once the files are selected, the user can preview the details to validate these are the intended ones:
 
