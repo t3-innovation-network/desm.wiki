@@ -1,5 +1,3 @@
-![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
-
 In order to begin mapping a specification, different steps are involved.
 
 The user can start by pressing the "Map a Specification" button at the top navigation bar (or the one that says "Start Mapping").
