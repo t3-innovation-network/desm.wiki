@@ -1,7 +1,7 @@
 The process of creating a new mapping involves the following steps:
 
 * [2.1. Uploading a specification file](#21-uploading-a-specification-file)
-* [2.2. Selecting abstract classes to map]
+* [2.2. Selecting abstract classes}
 * [2.3. Uploading additional vocabularies]
 * [2.4. Domain mapping]
 * [2.5. Property alignment]
@@ -17,7 +17,7 @@ The user can start by pressing the "New Mapping" button in the top navigation ba
 
 The first step in creating a new mapping is uploading a file containing your specification to the DESM tool. A few data is asked about the specification to be uploaded. First, a name, a version and use case (both not mandatory), and a domain.
 
-### The available domains
+### 2.2. Selecting abstract classes
 
 ![Available domains](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609281046/t3-desm/available-domains_qy5bf3.png)
 
