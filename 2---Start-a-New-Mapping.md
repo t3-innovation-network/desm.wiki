@@ -26,7 +26,11 @@ On the following screen, fill in the information for the following fields:
 
 Next, select the domain that you are mapping your specification to.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187001087-d8f51cf1-1ba5-490a-8060-f27ff834aa72.png)</kbd>
+In the image below, we have selected "Credential" as the domain we are mapping to.  This image also shows "Organization" in green which indicates that a synthetic spine has previously been created for that domain.
+
+**Please note:**  A synthetic spine is the aggregation of all properties from all specifications across all DSOs.  When a wants to map a property to the spine, and no suitable match exists, the user may then create a new synthetic property in the spine and map directly to it. In cases where no spine has previously been created, all properties in the specification will automatically be added to the spine (essentially creating a spine which is a duplicate of the specification being uploaded).  In this case, all elements that were added to the spine will automatically be mapped to the spine using the closest match mapping predicate (in most cases "Identical"). 
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187001228-992ef7b5-72e5-401b-b017-3fd617869c48.png)</kbd>
 
 The list of domains to be selected, depends on the [skos](https://www.w3.org/TR/skos-reference/) file placed on the `concepts` directory with the name ending on `...abstractClasses.json`. By default, the tool provides a file called `desmAbstractClasses.json` with the domains as listed in the image above.
 
