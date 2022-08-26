@@ -42,7 +42,7 @@ The tool supports CSV, RDF, JSON, XML or JSON-LD formats. The user can either up
 
 Once the files are selected, the user can preview the details to validate these are the intended ones:
 
-![File information previews](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609281465/t3-desm/file-previews_tvvmwd.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187003322-6b4e6596-7fbc-4a5d-a5a4-06cc5e29aa8f.png)</kbd>
 
 ### Processing the file (part 1)
 
