@@ -22,7 +22,7 @@ On the following screen, fill in the information for the following fields:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187000877-09f9597c-fb9f-430b-88aa-aad4af1701da.png)</kbd>
 
-### 2.2. Selecting a domain
+## 2.2. Selecting a domain
 
 Next, select the domain that you are mapping your specification to.
 
@@ -32,7 +32,7 @@ In the image below, we have selected "Credential" as the domain we are mapping t
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187001228-992ef7b5-72e5-401b-b017-3fd617869c48.png)</kbd>
 
-The list of domains to be selected, depends on the [skos](https://www.w3.org/TR/skos-reference/) file placed on the `concepts` directory with the name ending on `...abstractClasses.json`. By default, the tool provides a file called `desmAbstractClasses.json` with the domains as listed in the image above.
+The list of domains to be selected, depends on the configuration of the DESM which was set up by your system administrator.
 
 ### Uploading a file
 
