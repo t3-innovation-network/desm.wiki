@@ -1,9 +1,9 @@
 The process of creating a new mapping involves the following steps:
 
 * [2.1. Uploading a specification file](#21-uploading-a-specification-file)
-- [2.1.1 Selecting a domain](#211-selecting-a-domain)
-- [2.1.2 Selecting a file](#212-selecting-a-file)
-- [2.1.3 Selecting classes](#213-selecting-classes)
+  * [2.1.1 Selecting a domain](#211-selecting-a-domain)
+  * [2.1.2 Selecting a file](#212-selecting-a-file)
+  * [2.1.3 Selecting classes](#213-selecting-classes)
 * [2.3. Uploading additional vocabularies]
 * [2.4. Domain mapping]
 * [2.5. Property alignment]
