@@ -14,6 +14,14 @@ The user can start by pressing the "New Mapping" button in the top navigation ba
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/186999631-8ec4efcc-c48c-4b2f-ae56-e12bc5ea744f.png)</kbd>
 
+On the following screen, fill in the information for the following fields:
+
+* Name of your specification
+* Version
+* Use case (must be a valid URL)
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187000877-09f9597c-fb9f-430b-88aa-aad4af1701da.png)</kbd>
+
 
 The first step in creating a new mapping is uploading a file containing your specification to the DESM tool. A few data is asked about the specification to be uploaded. First, a name, a version and use case (both not mandatory), and a domain.
 
