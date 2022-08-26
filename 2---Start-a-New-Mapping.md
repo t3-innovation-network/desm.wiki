@@ -3,6 +3,7 @@ The process of creating a new mapping involves the following steps:
 * [2.1. Uploading a specification file](#21-uploading-a-specification-file)
 * [2.1.1 Selecting a domain](#211-selecting-a-domain)
 * [2.1.2 Selecting a file](#212-selecting-a-file)
+* [2.1.3 Selecting classes](#213-selecting-classes)
 * [2.3. Uploading additional vocabularies]
 * [2.4. Domain mapping]
 * [2.5. Property alignment]
@@ -44,7 +45,11 @@ Once the files are selected, the user can preview the details to validate these 
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187003322-6b4e6596-7fbc-4a5d-a5a4-06cc5e29aa8f.png)</kbd>
 
-### Processing the file (part 1)
+After selecting the file(s) to be uploaded, click the rounded orange button with a right arrow to start the upload process:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187003552-c3d441c9-d6af-49a2-ac21-ed6e18458e4c.png)</kbd>
+
+### 2.1.3 Selecting classes
 
 A rounded orange button with a right arrow appears to lead the user to process the file. Once the button is clicked, the tool will perform a few processes in order to find out if there are more than one only [rdfs:Class](https://www.w3.org/TR/rdf-schema/#ch_class) in the selected file/s. If it's so, it will prompt to select one or more of these classes.
 
