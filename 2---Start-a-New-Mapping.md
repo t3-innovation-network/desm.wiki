@@ -1,12 +1,21 @@
-In order to begin mapping a specification, different steps are involved.
+The process of creating a new mapping involves the following steps:
+
+1. Uploading a specification file
+2. Selecting abstract classes to map
+3. Uploading additional vocabularies
+4. Domain mapping
+5. Property alignment
+
+These steps are outlined below.
+
+## 2.1 Uploading a specification file
 
 The user can start by pressing the "New Mapping" button in the top navigation bar or the bottom left side of the screen.
 
-![image](https://user-images.githubusercontent.com/2940423/186999631-8ec4efcc-c48c-4b2f-ae56-e12bc5ea744f.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/186999631-8ec4efcc-c48c-4b2f-ae56-e12bc5ea744f.png)</kbd>
 
 
-## The specification form
-A few data is asked about the specification to be uploaded. First, a name, a version and use case (both not mandatory), and a domain.
+The first step in creating a new mapping is uploading a file containing your specification to the DESM tool. A few data is asked about the specification to be uploaded. First, a name, a version and use case (both not mandatory), and a domain.
 
 ### The available domains
 
