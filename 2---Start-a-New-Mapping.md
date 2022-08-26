@@ -51,11 +51,13 @@ After selecting the file(s) to be uploaded, click the rounded orange button with
 
 ### 2.1.3 Selecting classes
 
-A rounded orange button with a right arrow appears to lead the user to process the file. Once the button is clicked, the tool will perform a few processes in order to find out if there are more than one only [rdfs:Class](https://www.w3.org/TR/rdf-schema/#ch_class) in the selected file/s. If it's so, it will prompt to select one or more of these classes.
+Once the file/s has been uploaded, the tool will perform a check on the detected properties and classes found in the uploaded file in order to determine whether there are more than one [rdfs:Class](https://www.w3.org/TR/rdf-schema/#ch_class) in the uploaded file/s. If multiple classes are found, the user will be prompted to select one or more of these classes to include in the mapping.
 
-![Filter domains found in file](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609281806/t3-desm/filter-domains-in-file_j3dzqx.png)
+If the number of classes is very large, the search box at the top may be used to filter the list.  Once the desired classes have been selected, click "Done Selection" to continue.
 
-It may be the case only 1 domain was found in the file/s. In that case, the next step will be directly performed.
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187004940-90fbcca0-aaf2-43b1-bf33-9052d5f808bc.png)</kbd>
+
+If only 1 class is found in the file, the above step will be skipped.
 
 ### Processing the file (part 2)
 
