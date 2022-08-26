@@ -1,6 +1,6 @@
 The process of creating a new mapping involves the following steps:
 
-1. Uploading a specification file
+2.1. [Uploading a specification file](#21-uploading-a-specification-file)
 2. Selecting abstract classes to map
 3. Uploading additional vocabularies
 4. Domain mapping
