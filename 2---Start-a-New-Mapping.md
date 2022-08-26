@@ -35,7 +35,7 @@ In the image below, we have selected "Credential" as the domain we are mapping t
 
 The list of domains to be selected, depends on the configuration of the DESM which was set up by your system administrator.
 
-### Selecting a file
+### 2.1.1 Selecting a file
 
 The tool supports CSV, RDF, JSON, XML or JSON-LD formats. The user can either upload a single file or multiple at once. Each time the `browse` button is clicked, the already attached files are replaced by the new ones.
 
