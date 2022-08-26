@@ -1,13 +1,11 @@
 To start using the application, an administrator will have to [add the user](https://github.com/t3-innovation-network/desm/wiki/Adding-a-user) to the appropriate DSO using the configuration dashboard.
-When this process is complete, the user will receive a welcome email like in the image below:
+When this process is complete, the user will receive a welcome email like the one shown below:
 
 ## Welcome email  
 
 ![Welcome email](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609272462/t3-desm/welcome-email_wucjjk.png)
 
-If the user clicks in the Sign in button, it will redirect it to the sign in page.
-If the administrator shares the default password the user can use that one. Otherwise, the user can click in the
-"Forgot Password" link, and it will redirect the user to the screen to reset the password.
+If the user clicks in the Sign In button, he/she will be directed to the password reset screen to complete the account activation.
 
 ## Forgot Password Screen
 
