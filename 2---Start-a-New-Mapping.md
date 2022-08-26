@@ -2,6 +2,7 @@ The process of creating a new mapping involves the following steps:
 
 * [2.1. Uploading a specification file](#21-uploading-a-specification-file)
 * [2.1.1 Selecting a domain](#211-selecting-a-domain)
+* [2.1.2 Selecting a file](#212-selecting-a-file)
 * [2.3. Uploading additional vocabularies]
 * [2.4. Domain mapping]
 * [2.5. Property alignment]
@@ -35,7 +36,7 @@ In the image below, we have selected "Credential" as the domain we are mapping t
 
 The list of domains to be selected, depends on the configuration of the DESM which was set up by your system administrator.
 
-### 2.1.1 Selecting a file
+### 2.1.2 Selecting a file
 
 The tool supports CSV, RDF, JSON, XML or JSON-LD formats. The user can either upload a single file or multiple at once. Each time the `browse` button is clicked, the already attached files are replaced by the new ones.
 
