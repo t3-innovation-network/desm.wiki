@@ -1,7 +1,7 @@
 The process of creating a new mapping involves the following steps:
 
 * [2.1. Uploading a specification file](#21-uploading-a-specification-file)
-* [2.2. Selecting abstract classes](#22-selecting-abstract-classes)
+* [2.2. Selecting a domain](#22-selecting-a-domain)
 * [2.3. Uploading additional vocabularies]
 * [2.4. Domain mapping]
 * [2.5. Property alignment]
@@ -22,12 +22,11 @@ On the following screen, fill in the information for the following fields:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187000877-09f9597c-fb9f-430b-88aa-aad4af1701da.png)</kbd>
 
+### 2.2. Selecting a domain
 
-The first step in creating a new mapping is uploading a file containing your specification to the DESM tool. A few data is asked about the specification to be uploaded. First, a name, a version and use case (both not mandatory), and a domain.
+Next, select the domain that you are mapping your specification to.
 
-### 2.2. Selecting abstract classes
-
-![Available domains](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609281046/t3-desm/available-domains_qy5bf3.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187001087-d8f51cf1-1ba5-490a-8060-f27ff834aa72.png)</kbd>
 
 The list of domains to be selected, depends on the [skos](https://www.w3.org/TR/skos-reference/) file placed on the `concepts` directory with the name ending on `...abstractClasses.json`. By default, the tool provides a file called `desmAbstractClasses.json` with the domains as listed in the image above.
 
