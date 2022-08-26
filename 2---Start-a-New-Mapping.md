@@ -1,10 +1,10 @@
 The process of creating a new mapping involves the following steps:
 
-2.1. [Uploading a specification file](#21-uploading-a-specification-file)
-2.2. Selecting abstract classes to map
-2.3. Uploading additional vocabularies
-2.4. Domain mapping
-2.5. Property alignment
+* [2.1. Uploading a specification file](#21-uploading-a-specification-file)
+* [2.2. Selecting abstract classes to map]
+* [2.3. Uploading additional vocabularies]
+* [2.4. Domain mapping]
+* [2.5. Property alignment]
 
 These steps are outlined below.
 
