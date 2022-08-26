@@ -1,6 +1,4 @@
-![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
-
-To start using the application, an administrator will have to add the user to the tool using the dashboard.
+To start using the application, an administrator will have to [add the user](https://github.com/t3-innovation-network/desm/wiki/Adding-a-user) to the appropriate DSO using the configuration dashboard.
 When this process is complete, the user will receive a welcome email like in the image below:
 
 ## Welcome email  
