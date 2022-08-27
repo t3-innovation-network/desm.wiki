@@ -6,7 +6,7 @@ The process of creating a new mapping involves the following steps:
   * [2.1.3 Selecting classes](#213-selecting-classes)
   * [2.1.4 Previewing the file](#214-previewing-the-file)
 * [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies-optional)
-* [2.3. Domain mapping]
+* [2.3. Domain mapping](#23-domain-mapping)
 * [2.4. Property alignment]
 
 These steps are outlined below.
@@ -92,3 +92,12 @@ Enter the Name and URL and then click `Fetch`. Any concept schemes found in the 
 
 ![image](https://user-images.githubusercontent.com/2940423/187007573-d87f83b4-86ae-4d2e-a197-5989fefddf99.png)
 
+## 2.3. Domain mapping
+
+Now that the classes and concept schemes have been determined, it is time to select the properties that will be mapped to the domain.  In this screen we are not doing fine grained mapping of one property to another. We are simply selecting the properties that we wish to include in the mapping. We do this in order to keep the detail mapping screens manageable in size.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187008288-57bc8221-e700-462e-b70a-d6f84345b737.png)</kbd>
+
+The properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged to the left side of the screen and dropped in the section that displays "Drag a matching property here".
+
+Multiple properties can be selected at one time. A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right. When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
