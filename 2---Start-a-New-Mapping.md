@@ -68,7 +68,7 @@ After the classes in the previous step are selected, the tool will then convert 
 
 There is a radio button above the preview area where users can select which part of the imported file they wish to view: The specification and its properties, or one of the imported concept schemes.  The JSON displayed in the preview screen will change depending on which item is selected.
 
-![image](https://user-images.githubusercontent.com/2940423/187005851-dcb0ff0b-ed77-4a20-ad96-2d065aff4b69.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187005851-dcb0ff0b-ed77-4a20-ad96-2d065aff4b69.png)</kbd>
 
 In the image above the Publication Status Concept Scheme has been selected. If the user does not wish to import this concept scheme, it may be deleted by clicking the trash can icon on the right side of the screen.
 
