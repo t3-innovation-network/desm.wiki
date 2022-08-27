@@ -4,6 +4,7 @@ The process of creating a new mapping involves the following steps:
   * [2.1.1 Selecting a domain](#211-selecting-a-domain)
   * [2.1.2 Selecting a file](#212-selecting-a-file)
   * [2.1.3 Selecting classes](#213-selecting-classes)
+  * [2.1.4 Previewing the file](#214-previewing-the-file)
 * [2.3. Uploading additional vocabularies]
 * [2.4. Domain mapping]
 * [2.5. Property alignment]
@@ -59,11 +60,13 @@ If the number of classes is very large, the search box at the top may be used to
 
 If only 1 class is found in the file, the above step will be skipped.
 
-### Processing the file (part 2)
+### 2.1.4 Previewing the file
 
-The tool then will perform the filtering of the original detected properties and classes found in the uploaded file/s to generate a preview with only those properties that are related to the classes the user selected.
+After the classes in the previous step are selected, the tool will then convert those classes, their properties, and any concept schemes found in the file into JSON-LD and display a preview. (The preview is in JSON-LD regardless of the original format of the source file.)
 
-Then a preview will appear to let the user approve or re-import if necessary. This is a previous step to actually store the specification to the tool's records.
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187005587-f055495f-35cb-422e-bea6-32600c1970f9.png)</kbd>
+
+There is a radio button above the preview area where users can select which part of the imported file they wish to view: The specification and its properties, or one of the imported concept schemes.  The JSON displayed in the preview screen will change depending on which item is selected.
 
 ![Preview specification](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609282369/t3-desm/preview-specification_zmln9f.gif)
 
