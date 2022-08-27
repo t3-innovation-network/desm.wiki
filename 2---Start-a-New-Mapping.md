@@ -5,7 +5,7 @@ The process of creating a new mapping involves the following steps:
   * [2.1.2 Selecting a file](#212-selecting-a-file)
   * [2.1.3 Selecting classes](#213-selecting-classes)
   * [2.1.4 Previewing the file](#214-previewing-the-file)
-* [2.2. Uploading additional vocabularies]
+* [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies)
 * [2.3. Domain mapping]
 * [2.4. Property alignment]
 
