@@ -5,7 +5,7 @@ The process of creating a new mapping involves the following steps:
   * [2.1.2 Selecting a file](#212-selecting-a-file)
   * [2.1.3 Selecting classes](#213-selecting-classes)
   * [2.1.4 Previewing the file](#214-previewing-the-file)
-* [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies)
+* [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies-optional)
 * [2.3. Domain mapping]
 * [2.4. Property alignment]
 
@@ -77,9 +77,6 @@ In the image above the Publication Status Concept Scheme has been selected. If t
 If the specification file does not contain all concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187006434-1f9bb9bb-0257-452b-902b-0677bccdf58f.png)</kbd>
-
-
-
 
 Now the tool will process the file to create the specification. If the specification is the first to be linked to the selected domain (See [The available domains](#the-available-domains)) it will be marked as **the spine** for that domain, so forward specifications will map to it. This is how the recent uploaded spine specification would look like:
 
