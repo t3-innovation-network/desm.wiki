@@ -74,13 +74,15 @@ In the image above the Publication Status Concept Scheme has been selected. If t
 
 ### 2.2. Uploading additional vocabularies (optional)
 
-If the specification file does not contain all concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label.
+If the specification file does not contain all concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label. If you don't need to upload any additional vocabulary files, you can skip this step and proceed to 2.3 Domain Mapping.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187007225-d374a717-7c5b-431c-ac4d-5cb8ed2a5ead.png)</kbd>
 
 Enter a name for the file, and click `Browse` to select the desired file.  The file details will be shown below the file selector box after a file has been selected.  Once satisfied, click `Upload` to upload your vocabulary file:
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187007142-0c6ab1c5-b507-4c39-ba15-c1e4e1ea307f.png)</kbd>
+
+![image](https://user-images.githubusercontent.com/2940423/187007573-d87f83b4-86ae-4d2e-a197-5989fefddf99.png)
 
 Now the tool will process the file to create the specification. If the specification is the first to be linked to the selected domain (See [The available domains](#the-available-domains)) it will be marked as **the spine** for that domain, so forward specifications will map to it. This is how the recent uploaded spine specification would look like:
 
