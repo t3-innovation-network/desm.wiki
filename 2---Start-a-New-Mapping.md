@@ -82,8 +82,11 @@ Enter a name for the file, and click `Browse` to select the desired file.  The f
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187007142-0c6ab1c5-b507-4c39-ba15-c1e4e1ea307f.png)</kbd>
 
+Alternatively, users may upload vocabulary files via a direct link to a URL by clicking the `Fetch by URL` link:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187007809-1ea05544-8e40-44a5-b8e0-26a43f043d8a.png)</kbd>
+
+Enter the Name and URL and then click `Fetch`. Any concept schemes found in the link will be displayed below.  Click `Upload` when finished.
+
 ![image](https://user-images.githubusercontent.com/2940423/187007573-d87f83b4-86ae-4d2e-a197-5989fefddf99.png)
 
-Now the tool will process the file to create the specification. If the specification is the first to be linked to the selected domain (See [The available domains](#the-available-domains)) it will be marked as **the spine** for that domain, so forward specifications will map to it. This is how the recent uploaded spine specification would look like:
-
-![Spine uploaded](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270825/t3-desm/spine-uploaded_u0ve9a.png)
