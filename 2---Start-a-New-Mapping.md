@@ -78,6 +78,10 @@ If the specification file does not contain all concept schemes that you wish to 
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187006434-1f9bb9bb-0257-452b-902b-0677bccdf58f.png)</kbd>
 
+Enter a name for the file, and click `Browse` to select the desired file.  The file details will be shown below the file selector box after a file has been selected.  Once satisfied, click `Upload` to upload your vocabulary file:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187007142-0c6ab1c5-b507-4c39-ba15-c1e4e1ea307f.png)</kbd>
+
 Now the tool will process the file to create the specification. If the specification is the first to be linked to the selected domain (See [The available domains](#the-available-domains)) it will be marked as **the spine** for that domain, so forward specifications will map to it. This is how the recent uploaded spine specification would look like:
 
 ![Spine uploaded](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270825/t3-desm/spine-uploaded_u0ve9a.png)
