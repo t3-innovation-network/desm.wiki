@@ -76,7 +76,7 @@ In the image above the Publication Status Concept Scheme has been selected. If t
 
 If the specification file does not contain all concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187006434-1f9bb9bb-0257-452b-902b-0677bccdf58f.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187007225-d374a717-7c5b-431c-ac4d-5cb8ed2a5ead.png)</kbd>
 
 Enter a name for the file, and click `Browse` to select the desired file.  The file details will be shown below the file selector box after a file has been selected.  Once satisfied, click `Upload` to upload your vocabulary file:
 
