@@ -64,13 +64,13 @@ If only 1 class is found in the file, the above step will be skipped.
 
 After the classes in the previous step are selected, the tool will then convert those classes, their properties, and any concept schemes found in the file into JSON-LD and display a preview. (The preview is in JSON-LD regardless of the original format of the source file.)
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187005587-f055495f-35cb-422e-bea6-32600c1970f9.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187005799-d46047b0-6bc4-4258-9041-dfdb9a27eb2a.png)</kbd>
 
 There is a radio button above the preview area where users can select which part of the imported file they wish to view: The specification and its properties, or one of the imported concept schemes.  The JSON displayed in the preview screen will change depending on which item is selected.
 
-![Preview specification](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609282369/t3-desm/preview-specification_zmln9f.gif)
+![image](https://user-images.githubusercontent.com/2940423/187005851-dcb0ff0b-ed77-4a20-ad96-2d065aff4b69.png)
 
-In the image above there's a second tab with a Vocabulary. That's because a file may contain concepts alongside with the classes and properties of the graph, and the tool will also recognize it and put it in the correct concept scheme to organize it and let the user choice whether to keep or discard it.
+In the image above the Publication Status Concept Scheme has been selected. If the user does not wish to import this concept scheme, it may be deleted by clicking the trash can icon on the right side of the screen.
 
 ### Upload a vocabulary
 
