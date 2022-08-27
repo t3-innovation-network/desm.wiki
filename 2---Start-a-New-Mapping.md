@@ -5,9 +5,9 @@ The process of creating a new mapping involves the following steps:
   * [2.1.2 Selecting a file](#212-selecting-a-file)
   * [2.1.3 Selecting classes](#213-selecting-classes)
   * [2.1.4 Previewing the file](#214-previewing-the-file)
-* [2.3. Uploading additional vocabularies]
-* [2.4. Domain mapping]
-* [2.5. Property alignment]
+* [2.2. Uploading additional vocabularies]
+* [2.3. Domain mapping]
+* [2.4. Property alignment]
 
 These steps are outlined below.
 
@@ -72,14 +72,14 @@ There is a radio button above the preview area where users can select which part
 
 In the image above the Publication Status Concept Scheme has been selected. If the user does not wish to import this concept scheme, it may be deleted by clicking the trash can icon on the right side of the screen.
 
-### Upload a vocabulary
+### 2.2. Uploading additional vocabularies (optional)
 
-If some vocabulary information is missing and it's necessary to upload a separated file, or fetch it by URL, it can be achieved by pressing the label `Add Vocabulary`.
+If the specification file does not contain all concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label.
 
-![Upload a Vocabulary](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270825/t3-desm/add-vocabulary_p6ggjx.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187006434-1f9bb9bb-0257-452b-902b-0677bccdf58f.png)</kbd>
 
 
-## And that's it!
+
 
 Now the tool will process the file to create the specification. If the specification is the first to be linked to the selected domain (See [The available domains](#the-available-domains)) it will be marked as **the spine** for that domain, so forward specifications will map to it. This is how the recent uploaded spine specification would look like:
 
