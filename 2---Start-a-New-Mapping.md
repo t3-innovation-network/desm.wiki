@@ -108,7 +108,7 @@ Multiple properties can be selected at one time. A single click marks a property
 
 After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187008721-081f4c18-0a4e-4bb5-bf74-872c5e3e984d.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187008778-5fa52ef8-f2bd-4e3e-b47f-d08520e96d9b.png)</kbd>
 
 Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
 
