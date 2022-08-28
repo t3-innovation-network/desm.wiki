@@ -15,13 +15,18 @@ Now that the classes and concept schemes have been determined and successfully u
 * 3.3 Finalizing the domain mapping
 
 ## 3.1 Dragging and dropping properties
-When starting 
+
+When starting to map properties to a domain, the following screen is displayed. The properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged to the left side of the screen and dropped in the section that displays "Drag a matching property here".
+
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008288-57bc8221-e700-462e-b70a-d6f84345b737.png)</kbd>
 
-
-The properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged to the left side of the screen and dropped in the section that displays "Drag a matching property here".
-
 A search box at the top of the screen can be used to filter the properties on the right.
+
+Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
+
+### 3.1.1 Selecting a property
+
+In order to drag one or many properties to the domain being processed by the specification, the user will need to click in the property card, and it will light the borders. Each selected property will be placed at the top of the list to be dragged together.
 
 Multiple properties can be selected at one time. A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right. When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
 
@@ -31,7 +36,7 @@ After dragging and dropping some of the properties to the left, the number of pr
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008778-5fa52ef8-f2bd-4e3e-b47f-d08520e96d9b.png)</kbd>
 
-Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
+
 
 
 
@@ -41,9 +46,7 @@ The tool allows to see all the information that could be gathered about a proper
 
 ![Edit a property](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270826/t3-desm/edit-property_xbknov.png)
 
-## Click to select a property
 
-In order to drag one or many properties to the domain being processed by the specification, the user will need to click in the property card, and it will light the borders. Each selected property will be placed at the top of the list to be dragged together.
 
 ## Save changes
 If the user needs to continue working on the properties later, the button `Save Changes` will save the changes to our records, so the user can come later, even from a different device, and continue the work.
