@@ -19,7 +19,7 @@ Now that the classes and concept schemes have been determined and successfully u
 
 When starting to map properties to a domain, the following screen is displayed. The properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged to the left side of the screen and dropped in the section that displays "Drag a matching property here".
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187099645-029d48ab-4fa5-4d9f-b6b9-b8f562469cf2.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187099824-a1a30cb9-a9a4-4ca6-aca8-803ecfbb005b.png)</kbd>
 
 A search box at the top of the screen can be used to filter the properties on the right.
 
