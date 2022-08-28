@@ -70,7 +70,7 @@ There is a radio button above the preview area where users can select which part
 
 In the image above the Publication Status Concept Scheme has been selected. If the user does not wish to import this concept scheme, it may be deleted by clicking the trash can icon on the right side of the screen.
 
-If it is necessary to upload additional concept schemes to include in this mapping, proceed to the next section [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies-optional) for instructions on how to do this. Otherwise click `Looks Good` and then proceed to the [2.3. Domain mapping](#23-domain-mapping) section.
+If it is necessary to upload additional concept schemes to include in this mapping, proceed to the next section [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies-optional) for instructions on how to do this. Otherwise click `Looks Good` and then proceed to the Domain Mapping section.
 
 ### 2.2. Uploading additional vocabularies (optional)
 
@@ -90,3 +90,4 @@ Enter the Name and URL and then click `Fetch`. Any concept schemes found in the 
 
 ![image](https://user-images.githubusercontent.com/2940423/187007573-d87f83b4-86ae-4d2e-a197-5989fefddf99.png)
 
+When you are finished uploading any additional vocabulary files, click `Looks Good` and then proceed to the Domain Mapping section.
