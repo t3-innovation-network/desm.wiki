@@ -1,5 +1,3 @@
-![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
-
 Here the tool presents a screen with information about both the properties of the spine specification and the selected properties from the specification the user uploaded.
 
 This will allow the user to being mapping properties against the spine.
