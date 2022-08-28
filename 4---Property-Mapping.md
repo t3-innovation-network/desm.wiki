@@ -1,4 +1,4 @@
-ow that the properties to be mapped have been determined in the prior steps, it is time to map each property to a property in the synthetic spine.  
+Now that the properties to be mapped have been determined in the prior steps, it is time to map each property to a property in the synthetic spine.  
 
 **There are two ways to access the screen for mapping properties to the synthetic spine:**
 
