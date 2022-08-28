@@ -31,12 +31,20 @@ Users may select one or more properties at a time.
 
 A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187084051-7ecdbd18-beca-4cd4-9915-19a14daca73a.png)</kbd>
+
 
 ### 3.1.2 Deselecting a property
 
+If the property that you wish to deselect has not yet been mapped to the domain, then a simple single click of the mouse on the property will cause it to be deselected.
 
-Multiple properties can be selected at one time.  When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
+However, if a property has already been mapped to the domain (dragged to the left side of the screen), then it is necessary to click the `x` icon on the left side of the property card as shown below.
+
+![image](https://user-images.githubusercontent.com/2940423/187084445-f25c2c9a-95fa-4329-8d0e-8d54f98e7ca9.png)
+
+
+### Start here...
+
 
 After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
 
@@ -44,6 +52,9 @@ After dragging and dropping some of the properties to the left, the number of pr
 
 
 
+
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
 
 
 ## Edit a property
