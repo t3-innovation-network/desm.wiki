@@ -10,7 +10,7 @@ Now that the classes and concept schemes have been determined and successfully u
 * [3.1 Dragging and dropping properties](#31-dragging-and-dropping-properties)
   * [3.1.1 Selecting a property](#311-selecting-a-property)
   * [3.1.2 Deselecting a property](#312-deselecting-a-property)
-  * 3.1.3 Moving properties
+  * [3.1.3 Moving properties](#313-moving-properties)
 * 3.2 Editing properties (optional)
 * 3.3 Saving changes
 * 3.4 Finalizing the domain mapping
@@ -24,6 +24,7 @@ When starting to map properties to a domain, the following screen is displayed. 
 A search box at the top of the screen can be used to filter the properties on the right.
 
 Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
+
 
 ### 3.1.1 Selecting a property
 
@@ -43,8 +44,8 @@ However, if a property has already been mapped to the domain (dragged to the lef
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187084445-f25c2c9a-95fa-4329-8d0e-8d54f98e7ca9.png)</kbd>
 
 
-### Start here...
-
+### 3.1.3 Moving properties
+After you have finished selecting the properties to be mapped to the domain, 
 
 After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
 
