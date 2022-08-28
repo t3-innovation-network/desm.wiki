@@ -3,7 +3,7 @@ Now that the classes and concept schemes have been determined and successfully u
 **There are two ways to being mapping properties to a domain:**
 
 1. Automatically upon [2.3. Completing the upload](2---Start-a-New-Mapping#23-completing-the-upload).
-2. By navigating to the "View Mappings" screen and clicking the ![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png) icon.
+2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
 
 **There are X steps involved in domain mapping:**
 
@@ -40,7 +40,7 @@ If the property that you wish to deselect has not yet been mapped to the domain,
 
 However, if a property has already been mapped to the domain (dragged to the left side of the screen), then it is necessary to click the `x` icon on the left side of the property card as shown below.
 
-![image](https://user-images.githubusercontent.com/2940423/187084445-f25c2c9a-95fa-4329-8d0e-8d54f98e7ca9.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187084445-f25c2c9a-95fa-4329-8d0e-8d54f98e7ca9.png)</kbd>
 
 
 ### Start here...
