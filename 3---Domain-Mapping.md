@@ -12,7 +12,7 @@ Now that the classes and concept schemes have been determined and successfully u
   * [3.1.2 Deselecting a property](#312-deselecting-a-property)
   * [3.1.3 Moving properties](#313-moving-properties)
 * [3.2 Editing properties (optional)](#32-editing-properties-optional)
-* 3.3 Saving changes
+* [3.3 Saving changes](33-saving-changes)
 * 3.4 Finalizing the domain mapping
 
 ## 3.1 Dragging and dropping properties
@@ -68,9 +68,8 @@ The property details will be displayed and can be edited.  Changes are reflected
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187085353-bed7a3a0-c984-4105-9743-338350274156.png)</kbd>
 
-
-## Save changes
-If the user needs to continue working on the properties later, the button `Save Changes` will save the changes to our records, so the user can come later, even from a different device, and continue the work.
+## 3.3 Saving changes
+If the user needs to save changes but is not finished with the domain mapping, the button `Save Changes` will save the changes to our records, so the user can resume later and continue working.  The mapping status will remain unchanged.
 
 ## Confirm the selected properties
 
