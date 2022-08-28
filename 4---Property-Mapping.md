@@ -20,7 +20,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 
 ## 4.1 Dragging and dropping properties
 
-Here the tool presents a screen with information about both the properties of the spine specification and the selected properties from the specification the user uploaded.
+Here the tool presents a screen with information about both the properties of the spine specification (on the left side of the screen) and the selected properties from the specification the user uploaded (on the right side of the screen).
 
 This will allow the user to being mapping properties against the spine.
 
