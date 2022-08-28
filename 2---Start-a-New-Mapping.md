@@ -96,4 +96,6 @@ When you are finished uploading any additional vocabulary files, click `Looks Go
 
 ## 2.3. Completing the upload
 
-Upon completing the prior steps, the desired properties and concept schemes will be imported into the DESM tool, and the new mapping has been created. The mapping will have been marked "Uploaded" in the "View Mappings" screen of the tool indicating that the mapping is ready to proceed with Domain Mapping.  You are now ready to proceed to [Domain Mapping](3---Domain-Mapping).
+Upon completing the prior steps, the desired properties and concept schemes will be imported into the DESM tool, and the new mapping has been created. The mapping will have been marked "Uploaded" in the "View Mappings" screen of the tool indicating that the mapping is ready to proceed with Domain Mapping.  If you exit the tool at this point, your work will be saved and you can resume editing later by visiting the "View Mappings" screen.
+
+You are now ready to proceed to [Domain Mapping](3---Domain-Mapping).
