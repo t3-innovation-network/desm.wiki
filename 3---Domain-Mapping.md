@@ -10,6 +10,19 @@ There are two ways to being mapping properties to a domain:
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008288-57bc8221-e700-462e-b70a-d6f84345b737.png)</kbd>
 
 
+The properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged to the left side of the screen and dropped in the section that displays "Drag a matching property here".
+
+A search box at the top of the screen can be used to filter the properties on the right.
+
+Multiple properties can be selected at one time. A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right. When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
+
+After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187008778-5fa52ef8-f2bd-4e3e-b47f-d08520e96d9b.png)</kbd>
+
+Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
 
 
 
