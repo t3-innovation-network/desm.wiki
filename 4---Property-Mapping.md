@@ -5,18 +5,18 @@ ow that the properties to be mapped have been determined in the prior steps, it 
 1. Automatically upon [3.4 Finalizing the domain mapping](3---Domain-Mapping#34-finalizing-the-domain-mapping).
 2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
 
-**There are 4 steps involved in property mapping:**
-4.1 Dragging and dropping properties
-4.1.1 Selecting a property
-4.1.2 Deselecting a property
-4.1.3 Moving properties
-4.1.4 Removing a mapped property
-4.2 Selecting a mapping predicate
-4.2.1 Adding a comment (optional)
-4.2.2 Changing a mapping predicate
-4.3 Adding synthetic elements to the spine
-4.4 Saving changes
-4.5 Finalizing the property mapping
+**There are 5 steps involved in property mapping:**
+* 4.1 Dragging and dropping properties
+  * 4.1.1 Selecting a property
+  * 4.1.2 Deselecting a property
+  * 4.1.3 Moving properties
+  * 4.1.4 Removing a mapped property
+* 4.2 Selecting a mapping predicate
+  * 4.2.1 Adding a comment (optional)
+  * 4.2.2 Changing a mapping predicate
+* 4.3 Adding synthetic elements to the spine
+* 4.4 Saving changes
+* 4.5 Finalizing the property mapping
 
 Here the tool presents a screen with information about both the properties of the spine specification and the selected properties from the specification the user uploaded.
 
