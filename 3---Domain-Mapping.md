@@ -64,17 +64,13 @@ In order to do this, click the <kbd>![image](https://user-images.githubuserconte
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187085181-642f14f7-037c-450d-91e2-30849500c093.png)</kbd>
 
-The property details will be displayed:
+The property details will be displayed and can be edited.  Changes are reflected in the `Raw window`.  If needed, additional vocabularies can be uploaded by clicking `Add Vocabulary` and following the instructions for [2.2. Uploading additional vocabularies (optional)](2---Start-a-New-Mapping#22-uploading-additional-vocabularies-optional).
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187085353-bed7a3a0-c984-4105-9743-338350274156.png)</kbd>
 
 
 ## Save changes
 If the user needs to continue working on the properties later, the button `Save Changes` will save the changes to our records, so the user can come later, even from a different device, and continue the work.
-
-## Deselect a property
-
-If a property that appears as selected, specially after saving changes, it is perfectly possible to deselect it by clicking on the `x` icon at the left side of the property card.
 
 ## Confirm the selected properties
 
