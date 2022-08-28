@@ -6,7 +6,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
 
 **There are 5 steps involved in property mapping:**
-* [4.1 Dragging and dropping properties](41-dragging-and-dropping-properties)
+* [4.1 Dragging and dropping properties](#41-dragging-and-dropping-properties)
   * 4.1.1 Selecting a property
   * 4.1.2 Deselecting a property
   * 4.1.3 Moving properties
