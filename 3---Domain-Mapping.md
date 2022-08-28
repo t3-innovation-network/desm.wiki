@@ -11,7 +11,7 @@ Now that the classes and concept schemes have been determined and successfully u
   * [3.1.1 Selecting a property](#311-selecting-a-property)
   * [3.1.2 Deselecting a property](#312-deselecting-a-property)
   * [3.1.3 Moving properties](#313-moving-properties)
-* 3.2 Editing properties (optional)
+* [3.2 Editing properties (optional)](#32-editing-properties-optional)
 * 3.3 Saving changes
 * 3.4 Finalizing the domain mapping
 
@@ -56,7 +56,9 @@ After dragging and dropping some of the properties to the left, the number of pr
 Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
 
 
-## Edit a property
+## 3.2 Editing properties (optional)
+
+If desired, a user may view and make changes to the attributes associated with a property prior to mapping that property to the domain.
 
 The tool allows to see all the information that could be gathered about a property during the process of the uploaded file. The user can change each attribute of the property and see the changes in the raw window at the right side of this screen.
 
