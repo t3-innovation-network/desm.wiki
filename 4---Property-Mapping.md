@@ -6,6 +6,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
 
 **There are 5 steps involved in property mapping:**
+
 * [4.1 Dragging and dropping properties](#41-dragging-and-dropping-properties)
   * 4.1.1 Selecting a property
   * 4.1.2 Deselecting a property
@@ -19,6 +20,15 @@ Now that the properties to be mapped have been determined in the prior steps, it
 * 4.5 Finalizing the property mapping
 
 ## 4.1 Dragging and dropping properties
+When starting to map properties to the spine, the following screen is displayed. The properties in the spine will be listed on the left side of the screen, and any properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged from the right side of the screen to the matching property on the left side of the screen and dropped in the section that displays `Drag a matching property here`.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187100228-25511230-5f59-4cc0-ba89-6679f08b0a47.png)</kbd>
+
+
+A search box at the top of the screen can be used to filter the properties on the right.
+
+Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
+
 
 Here the tool presents a screen with information about both the properties of the spine specification (on the left side of the screen) and the selected properties from the specification the user uploaded (on the right side of the screen).
 
