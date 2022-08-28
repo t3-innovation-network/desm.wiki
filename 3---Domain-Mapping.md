@@ -5,7 +5,7 @@ Now that the classes and concept schemes have been determined and successfully u
 1. Automatically upon [2.3. Completing the upload](2---Start-a-New-Mapping#23-completing-the-upload).
 2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
 
-**There are X steps involved in domain mapping:**
+**There are 4 steps involved in domain mapping:**
 
 * [3.1 Dragging and dropping properties](#31-dragging-and-dropping-properties)
   * [3.1.1 Selecting a property](#311-selecting-a-property)
