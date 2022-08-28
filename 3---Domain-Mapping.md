@@ -1,5 +1,3 @@
-![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
-
 Now that the user uploaded a specification successfully, it's time to select the properties that needs to be mapped. The specification is marked as `Uploaded` and the user can begin working on the properties, to select those that are going to be part of the mapping. It might be all, or not. And this screen also allows to edit a property, with information that's useful for the export.
 
 ![Selecting properties](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270825/t3-desm/selecting-properties_xivl8u.png)
