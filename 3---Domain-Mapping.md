@@ -12,7 +12,8 @@ Now that the classes and concept schemes have been determined and successfully u
   * [3.1.2 Deselecting a property](#312-deselecting-a-property)
   * 3.1.3 Moving properties
 * 3.2 Editing properties (optional)
-* 3.3 Finalizing the domain mapping
+* 3.3 Saving changes
+* 3.4 Finalizing the domain mapping
 
 ## 3.1 Dragging and dropping properties
 
