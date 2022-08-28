@@ -1,5 +1,3 @@
-![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
-
 # Description
 All the resources in the DESM tool can be accessed as JSON-LD through the `resources api`. The following root endpoints are available to use:
 
