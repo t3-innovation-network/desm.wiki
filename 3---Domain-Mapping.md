@@ -5,7 +5,13 @@ There are two ways to being mapping properties to a domain:
 1. Automatically upon [2.3. Completing the upload](2---Start-a-New-Mapping#23-completing-the-upload).
 2. By navigating to the "View Mappings" screen and clicking the ![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png) icon.
 
+There are X steps involved in domain mapping:
 
+* 3.1 Dragging and dropping properties
+  * 3.1.1 Selecting a property
+  * 3.1.2 Deselecting a property
+  * 3.1.3 Moving properties
+* 3.2 Editing properties (optional)
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008288-57bc8221-e700-462e-b70a-d6f84345b737.png)</kbd>
 
