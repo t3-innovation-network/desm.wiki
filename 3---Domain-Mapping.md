@@ -74,4 +74,4 @@ If the user needs to save changes but is not finished with the domain mapping, t
 ## 3.4 Finalizing the domain mapping
 When finished dragging all desired properties to the left side of the screen, the mapping can be finalized (i.e. marked as `In-Progress`) meaning that it is now possible to advance to the next stage of the mapping process: Property Mapping. This is achieved by clicking on the `Done Domain Mapping` button.
 
-Now the mapping status will be set to `In-Progress`, and the user will be directed to the [Property Mapping](4---Property-Mapping) screen.
+Now the mapping status will be set to `In-Progress`, and the user will be directed to the [4 Property Mapping](4---Property-Mapping) screen.
