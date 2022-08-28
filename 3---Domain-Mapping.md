@@ -13,7 +13,7 @@ Now that the classes and concept schemes have been determined and successfully u
   * [3.1.3 Moving properties](#313-moving-properties)
 * [3.2 Editing properties (optional)](#32-editing-properties-optional)
 * [3.3 Saving changes](33-saving-changes)
-* 3.4 Finalizing the domain mapping
+* [3.4 Finalizing the domain mapping](34-finalizing-the-domain-mapping)
 
 ## 3.1 Dragging and dropping properties
 
@@ -71,10 +71,7 @@ The property details will be displayed and can be edited.  Changes are reflected
 ## 3.3 Saving changes
 If the user needs to save changes but is not finished with the domain mapping, the button `Save Changes` will save the changes to our records, so the user can resume later and continue working.  The mapping status will remain unchanged.
 
-## Confirm the selected properties
+## 3.4 Finalizing the domain mapping
+When finished dragging all desired properties to the left side of the screen, the mapping can be finalized (i.e. marked as `In-Progress`) meaning that it is now possible to advance to the next stage of the mapping process: Property Mapping. This is achieved by clicking on the `Done Domain Mapping` button.
 
-If the user is fine with the selected properties, the mapping can be marked as `In-Progress` meaning that the mapping started. This is achieved by clicking on the `Done Domain Mapping` button in the top navigation bar.
-
-## And that's it!
-
-Now the tool will mark the mapping as `In-Progress`, as mentioned, and the mapping begins...
+Now the mapping status will be set to `In-Progress`, and the user will be directed to the Property Mapping screen.
