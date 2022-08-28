@@ -45,17 +45,15 @@ However, if a property has already been mapped to the domain (dragged to the lef
 
 
 ### 3.1.3 Moving properties
-After you have finished selecting the properties to be mapped to the domain, 
+When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
 
 After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008778-5fa52ef8-f2bd-4e3e-b47f-d08520e96d9b.png)</kbd>
 
-
-
-
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
+Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
 
 
 ## Edit a property
