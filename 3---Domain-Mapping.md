@@ -8,8 +8,8 @@ Now that the classes and concept schemes have been determined and successfully u
 **There are X steps involved in domain mapping:**
 
 * [3.1 Dragging and dropping properties](#31-dragging-and-dropping-properties)
-  * 3.1.1 Selecting a property
-  * 3.1.2 Deselecting a property
+  * [3.1.1 Selecting a property](#311-selecting-a-property)
+  * [3.1.2 Deselecting a property](#312-deselecting-a-property)
   * 3.1.3 Moving properties
 * 3.2 Editing properties (optional)
 * 3.3 Finalizing the domain mapping
@@ -26,11 +26,16 @@ Additionally, the `Hide mapped properties` checkbox at the top right corner of t
 
 ### 3.1.1 Selecting a property
 
-In order to drag one or many properties to the domain being processed by the specification, the user will need to click in the property card, and it will light the borders. Each selected property will be placed at the top of the list to be dragged together.
+Users may select one or more properties at a time.
 
-Multiple properties can be selected at one time. A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right. When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
+A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
+
+### 3.1.2 Deselecting a property
+
+
+Multiple properties can be selected at one time.  When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
 
 After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
 
