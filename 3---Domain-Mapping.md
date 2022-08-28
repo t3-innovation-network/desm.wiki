@@ -7,12 +7,15 @@ There are two ways to being mapping properties to a domain:
 
 There are X steps involved in domain mapping:
 
-* 3.1 Dragging and dropping properties
+* [3.1 Dragging and dropping properties](#31-dragging-and-dropping-properties)
   * 3.1.1 Selecting a property
   * 3.1.2 Deselecting a property
   * 3.1.3 Moving properties
 * 3.2 Editing properties (optional)
+* 3.3 Finalizing the domain mapping
 
+## 3.1 Dragging and dropping properties
+When starting 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187008288-57bc8221-e700-462e-b70a-d6f84345b737.png)</kbd>
 
 
