@@ -1,3 +1,12 @@
+ow that the properties to be mapped have been determined in the prior steps, it is time to map each property to a property in the synthetic spine.  
+
+**There are two ways to being mapping properties to a domain:**
+
+1. Automatically upon [2.3. Completing the upload](2---Start-a-New-Mapping#23-completing-the-upload).
+2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
+
+**There are X steps involved in domain mapping:**
+
 Here the tool presents a screen with information about both the properties of the spine specification and the selected properties from the specification the user uploaded.
 
 This will allow the user to being mapping properties against the spine.
