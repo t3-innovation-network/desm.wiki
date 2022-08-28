@@ -60,7 +60,10 @@ Additionally, the `Hide mapped properties` checkbox at the top right corner of t
 
 If desired, a user may view and make changes to the attributes associated with a property prior to mapping that property to the domain.
 
-The tool allows to see all the information that could be gathered about a property during the process of the uploaded file. The user can change each attribute of the property and see the changes in the raw window at the right side of this screen.
+In order to do this, click the <kbd>![image](https://user-images.githubusercontent.com/2940423/187085221-2d5fe264-d477-4238-9534-a849f4df8612.png)</kbd> icon within the property card.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187085181-642f14f7-037c-450d-91e2-30849500c093.png)</kbd>
+
 
 ![Edit a property](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270826/t3-desm/edit-property_xbknov.png)
 
