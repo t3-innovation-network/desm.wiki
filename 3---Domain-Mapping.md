@@ -64,9 +64,9 @@ In order to do this, click the <kbd>![image](https://user-images.githubuserconte
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187085181-642f14f7-037c-450d-91e2-30849500c093.png)</kbd>
 
+The property details will be displayed:
 
-![Edit a property](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270826/t3-desm/edit-property_xbknov.png)
-
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187085353-bed7a3a0-c984-4105-9743-338350274156.png)</kbd>
 
 
 ## Save changes
