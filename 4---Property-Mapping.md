@@ -6,7 +6,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
 
 **There are 5 steps involved in property mapping:**
-* 4.1 Dragging and dropping properties
+* [4.1 Dragging and dropping properties](41-dragging-and-dropping-properties)
   * 4.1.1 Selecting a property
   * 4.1.2 Deselecting a property
   * 4.1.3 Moving properties
@@ -17,6 +17,8 @@ Now that the properties to be mapped have been determined in the prior steps, it
 * 4.3 Adding synthetic elements to the spine
 * 4.4 Saving changes
 * 4.5 Finalizing the property mapping
+
+## 4.1 Dragging and dropping properties
 
 Here the tool presents a screen with information about both the properties of the spine specification and the selected properties from the specification the user uploaded.
 
