@@ -8,7 +8,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 **There are 5 steps involved in property mapping:**
 
 * [4.1 Dragging and dropping properties](#41-dragging-and-dropping-properties)
-  * [4.1.1 Selecting a property](411-selecting-a-property)
+  * [4.1.1 Selecting a property](#411-selecting-a-property)
   * 4.1.2 Deselecting a property
   * 4.1.3 Moving properties
   * 4.1.4 Removing a mapped property
