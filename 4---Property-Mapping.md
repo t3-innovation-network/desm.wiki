@@ -14,7 +14,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
   * [4.1.4 Removing a mapped property](#414-removing-a-mapped-property)
 * [4.2 Selecting a mapping predicate](#42-selecting-a-mapping-predicate)
   * [4.2.1 Adding a comment (optional)](#421-adding-a-comment-optional)
-  * 4.2.2 Changing a mapping predicate
+  * [4.2.2 Changing a mapping predicate](#422-changing-a-mapping-predicate)
 * 4.3 Adding synthetic elements to the spine
 * 4.4 Saving changes
 * 4.5 Finalizing the property mapping
@@ -80,6 +80,12 @@ The following screen will be opened allowing the user to enter a comment:
 After saving the comment, a green dot will appear to the left of the mapping predicate to indicate the presence of a comment.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187102804-05b85deb-8b93-450c-86cb-123fb5facc1a.png)</kbd>
+
+## 4.2.2 Changing a mapping predicate
+
+The user can change the mapping predicate previously assigned to an alignment by clicking on the edit button which is made visible by clicking the `down arrow` icon on the mapping predicate. This will open a modal window to allow the user select a different mapping predicate.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187103102-e265714c-6105-4001-a55f-781cbadd5262.png)</kbd>
 
 ## Save the changes
 
