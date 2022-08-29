@@ -40,16 +40,20 @@ When the DESM tool is initially configured, the spine for each domain is empty b
 
 Properties on the right side of the screen can be selected the same way as in the [3.1.1 Selecting a property](3---Domain-Mapping#311-selecting-a-property) screen. Users may select one or more properties at a time.
 
+** Important Note: ** Multiple properties on the right can be mapped to a single element on the left.  See image below.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187101425-e92f612d-f521-4098-a13a-2667b90da028.png)</kbd>
+
 ## 4.1.2 Deselecting a property
 Properties on the right side of the screen can be deselected the same way as in the [3.1.2 Deselecting a property](3---Domain-Mapping#312-deselecting-a-property) screen.
 
-## Drag the properties to a spine property
+## 4.1.3 Moving properties
 
 For each spine term, now there's a row with three cards. The first one with information about the spine property, the second, with information about the predicates, and the last one, with a drop zone, available to receive property card/s.
 
 The user can select one or more properties from the list in the right side of the screen, and drop into one of these drop zones to indicate that the selected property is going to be mapped against the spine term in the same row as the drop zone in which the property was dropped.
 
-![Dragging a property](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609286420/t3-desm/dragging-a-property_zmygdg.png)
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187101322-e3aa9d00-a0ae-4e73-91ef-4f15f2c667f6.png)</kbd>
 
 ## The available predicates
 
