@@ -15,7 +15,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 * [4.2 Selecting a mapping predicate](#42-selecting-a-mapping-predicate)
   * [4.2.1 Adding a comment (optional)](#421-adding-a-comment-optional)
   * [4.2.2 Changing a mapping predicate](#422-changing-a-mapping-predicate)
-* 4.3 Adding synthetic elements to the spine
+* [4.3 Adding synthetic elements to the spine](#43-adding-synthetic-elements-to-the-spine)
 * 4.4 Saving changes
 * 4.5 Finalizing the property mapping
 
@@ -87,6 +87,22 @@ The user can change the mapping predicate previously assigned to an alignment by
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187103102-e265714c-6105-4001-a55f-781cbadd5262.png)</kbd>
 
+## 4.3 Adding synthetic elements to the spine
+
+If there are properties in your specification that do not map to any existing property in the spine, then it is necessary to add your elements to the spine.  
+
+Click the `Add Synthetic` button:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187103352-aff257ea-182a-42c7-bc2c-16e79f3eb64c.png)</kbd>
+
+A new row will be added to the mapping screen.  The properties on the left and right will be blank, but the "closest match" predicate will be automatically pre-selected.  The "closest match" predicate was determined by the administrator during system installation.  In the example below, "Identical" is the closest match.  When adding a new synthetic element to the spine, the element on the left will always be identical to the element on the right.  See below.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187103476-953b7f41-d493-464a-944f-78a5ca674eab.png)</kbd>
+
+The next step is for the user to drag and drop the desired property from the list of available properties and drop it in the "drop zone" on the new row:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187103704-6084e509-4a4a-40dd-af25-23cbe9cfddaf.png)</kbd>
+
 ## Save the changes
 
 The user can always click on `Save Changes` and continue mapping in a different moment, and also with a different device.
@@ -94,6 +110,7 @@ The user can always click on `Save Changes` and continue mapping in a different 
 ## Done mapping
 
 Once the user is confident with the mapping work, the mapping can be marked as `Mapped` by clicking on the `Done Mapping` button.
+
 
 ## Specifications List
 
