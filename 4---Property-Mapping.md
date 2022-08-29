@@ -12,8 +12,8 @@ Now that the properties to be mapped have been determined in the prior steps, it
   * [4.1.2 Deselecting a property](#412-deselecting-a-property)
   * [4.1.3 Moving properties](#413-moving-properties)
   * [4.1.4 Removing a mapped property](#414-removing-a-mapped-property)
-* 4.2 Selecting a mapping predicate
-  * 4.2.1 Adding a comment (optional)
+* [4.2 Selecting a mapping predicate](#42-selecting-a-mapping-predicate)
+  * [4.2.1 Adding a comment (optional)](#421-adding-a-comment-optional)
   * 4.2.2 Changing a mapping predicate
 * 4.3 Adding synthetic elements to the spine
 * 4.4 Saving changes
@@ -61,17 +61,25 @@ In order to remove a property that has been mapped, simply click the `X` icon at
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187101601-05fb05b4-cb6b-4306-b29a-d916551e47ff.png)</kbd>
 
-## The available predicates
+## 4.2 Selecting a mapping predicate
 
-The list of predicates being shown when the user clicks on the card in the center depends entirely on the [skos](https://www.w3.org/TR/skos-reference/) file placed in the `concepts` directory with the name ending in `...predicates.json`.
+Select a mapping predicate for each property in the spine using the dropdown in the center of the screen.
 
-The tool provides by default a file which makes a set of predicates to let the use work with. This file is called `desmMappingPredicates.json`.
+A mapping predicate must be chosen for every property in the spine even if there is not a match in the specification being mapped. In cases where there is no match, select the "No Match" mapping predicate.
 
-![Predicates list](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609286117/t3-desm/predicates-list_atf5vx.png)
+## 4.2.1 Adding a comment (optional)
 
-## Add a comment to an alignment
+The user can add a comment to an alignment by clicking on the comment button which is made visible by clicking the `down arrow` icon on the mapping predicate. This will open a modal window to allow the user add a text which will be saved along with the alignment.
 
-The user can add a comment to an alignment by clicking on the comment button. It will open a modal window to allow the user add a text which will be saved against the alignment.
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187102657-47951094-5e14-47b8-a95c-7494068258f8.png)</kbd>
+
+The following screen will be opened allowing the user to enter a comment:
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187102729-cbf8cc1f-9742-4af1-b46d-e7ec887af524.png)</kbd>
+
+After saving the comment, a green dot will appear to the left of the mapping predicate to indicate the presence of a comment.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187102804-05b85deb-8b93-450c-86cb-123fb5facc1a.png)</kbd>
 
 ## Save the changes
 
