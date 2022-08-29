@@ -9,7 +9,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 
 * [4.1 Dragging and dropping properties](#41-dragging-and-dropping-properties)
   * [4.1.1 Selecting a property](#411-selecting-a-property)
-  * 4.1.2 Deselecting a property
+  * [4.1.2 Deselecting a property](#412-deselecting-a-property)
   * 4.1.3 Moving properties
   * 4.1.4 Removing a mapped property
 * 4.2 Selecting a mapping predicate
@@ -40,6 +40,8 @@ When the DESM tool is initially configured, the spine for each domain is empty b
 
 Properties on the right side of the screen can be selected the same way as in the [3.1.1 Selecting a property](3---Domain-Mapping#311-selecting-a-property) screen. Users may select one or more properties at a time.
 
+## 4.1.2 Deselecting a property
+Properties on the right side of the screen can be deselected the same way as in the [3.1.2 Deselecting a property](3---Domain-Mapping#312-deselecting-a-property) screen.
 
 ## Drag the properties to a spine property
 
