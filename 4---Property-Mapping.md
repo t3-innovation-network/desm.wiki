@@ -16,8 +16,8 @@ Now that the properties to be mapped have been determined in the prior steps, it
   * [4.2.1 Adding a comment (optional)](#421-adding-a-comment-optional)
   * [4.2.2 Changing a mapping predicate](#422-changing-a-mapping-predicate)
 * [4.3 Adding synthetic elements to the spine](#43-adding-synthetic-elements-to-the-spine)
-* 4.4 Saving changes
-* 4.5 Finalizing the property mapping
+* [4.4 Saving changes](#44-saving-changes)
+* [4.5 Finalizing the property mapping](#45-finalizing-the-property-mapping)
 
 ## 4.1 Dragging and dropping properties
 When starting to map properties to the spine, the following screen is displayed. The properties in the spine will be listed on the left side of the screen, and any properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged from the right side of the screen to the matching property on the left side of the screen and dropped in the section that displays `Drag a matching property here`.
@@ -103,13 +103,20 @@ The next step is for the user to drag and drop the desired property from the lis
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187103704-6084e509-4a4a-40dd-af25-23cbe9cfddaf.png)</kbd>
 
-## Save the changes
+## 4.4 Saving changes
 
-The user can always click on `Save Changes` and continue mapping in a different moment, and also with a different device.
+The user can always click on `Save Changes` and continue mapping later. Doing so does not change the status of the mapping.
 
-## Done mapping
+## 4.5 Finalizing the property mapping
 
 Once the user is confident with the mapping work, the mapping can be marked as `Mapped` by clicking on the `Done Mapping` button.
+
+The `Done Mapping` button will be disabled until the following conditions have been met:
+
+* All spine properties have a mapping predicate assigned.
+* All specification properties have been dragged into the mapping.
+
+If either of the above conditions is not met, it will not be possible finalize the mapping.
 
 
 ## Specifications List
