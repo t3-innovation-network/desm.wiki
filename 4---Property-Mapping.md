@@ -10,7 +10,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 * [4.1 Dragging and dropping properties](#41-dragging-and-dropping-properties)
   * [4.1.1 Selecting a property](#411-selecting-a-property)
   * [4.1.2 Deselecting a property](#412-deselecting-a-property)
-  * 4.1.3 Moving properties
+  * [4.1.3 Moving properties](#413-moving-properties)
   * 4.1.4 Removing a mapped property
 * 4.2 Selecting a mapping predicate
   * 4.2.1 Adding a comment (optional)
