@@ -29,12 +29,12 @@ Two search boxes at the top of the screen can be used to filter the properties o
 
 Additionally, two `Hide mapped properties` checkboxes at the top of the screen can be used to hide any properties that have already been added. The box on the left controls the elements in the spine while the box on the right controls the elements in the specification being mapped. This keeps the list of properties easier to manage.
 
+**Important note when uploading a specification to an empty spine:**
 
-Here the tool presents a screen with information about both the properties of the spine specification (on the left side of the screen) and the selected properties from the specification the user uploaded (on the right side of the screen).
+When the DESM tool is initially configured, the spine for each domain is empty because no specifications have been uploaded.  Hence, the first time that someone uploads a specification to an empty spine, the DESM tool will automatically add all elements to the synthetic spine and select the default "closest match" mapping predicate to each mapping (as defined by the system administrator).  See the screenshot below for an example.
 
-This will allow the user to being mapping properties against the spine.
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187100792-a8320033-35db-4fb7-bfd1-383726cc9d1a.png)</kbd>
 
-![Mapping a property](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609270825/t3-desm/mapping-a-property_yrsjbt.png)
 
 ## Click to select a property
 
