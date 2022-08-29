@@ -11,7 +11,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
   * [4.1.1 Selecting a property](#411-selecting-a-property)
   * [4.1.2 Deselecting a property](#412-deselecting-a-property)
   * [4.1.3 Moving properties](#413-moving-properties)
-  * 4.1.4 Removing a mapped property
+  * [4.1.4 Removing a mapped property](#414-removing-a-mapped-property)
 * 4.2 Selecting a mapping predicate
   * 4.2.1 Adding a comment (optional)
   * 4.2.2 Changing a mapping predicate
@@ -54,6 +54,12 @@ For each spine term, now there's a row with three cards. The first one with info
 The user can select one or more properties from the list in the right side of the screen, and drop into one of these drop zones to indicate that the selected property is going to be mapped against the spine term in the same row as the drop zone in which the property was dropped.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187101322-e3aa9d00-a0ae-4e73-91ef-4f15f2c667f6.png)</kbd>
+
+## 4.1.4 Removing a mapped property
+
+In order to remove a property that has been mapped, simply click the `X` icon at the left side of the property name.  The image below shows the `X` icon and an example of a property mapping that has been removed.
+
+<kbd>![image](https://user-images.githubusercontent.com/2940423/187101601-05fb05b4-cb6b-4306-b29a-d916551e47ff.png)</kbd>
 
 ## The available predicates
 
