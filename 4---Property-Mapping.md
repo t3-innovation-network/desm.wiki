@@ -8,7 +8,7 @@ Now that the properties to be mapped have been determined in the prior steps, it
 **There are 5 steps involved in property mapping:**
 
 * [4.1 Dragging and dropping properties](#41-dragging-and-dropping-properties)
-  * 4.1.1 Selecting a property
+  * [4.1.1 Selecting a property](411-selecting-a-property)
   * 4.1.2 Deselecting a property
   * 4.1.3 Moving properties
   * 4.1.4 Removing a mapped property
@@ -36,9 +36,10 @@ When the DESM tool is initially configured, the spine for each domain is empty b
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187100792-a8320033-35db-4fb7-bfd1-383726cc9d1a.png)</kbd>
 
 
-## Click to select a property
+## 4.1.1 Selecting a property
 
-The same way as in the `Mapping to Domains` screen, the user can click into a property card to select it and it will show its borders to indicate it's ready to be dragged.
+Properties on the right side of the screen can be selected the same way as in the [3.1.1 Selecting a property](3---Domain-Mapping#311-selecting-a-property) screen. Users may select one or more properties at a time.
+
 
 ## Drag the properties to a spine property
 
