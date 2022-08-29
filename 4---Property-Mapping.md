@@ -25,9 +25,9 @@ When starting to map properties to the spine, the following screen is displayed.
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187100228-25511230-5f59-4cc0-ba89-6679f08b0a47.png)</kbd>
 
 
-A search box at the top of the screen can be used to filter the properties on the right.
+Two search boxes at the top of the screen can be used to filter the properties on the left or right side of the screen.
 
-Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
+Additionally, two `Hide mapped properties` checkboxes at the top of the screen can be used to hide any properties that have already been added. The box on the left controls the elements in the spine while the box on the right controls the elements in the specification being mapped. This keeps the list of properties easier to manage.
 
 
 Here the tool presents a screen with information about both the properties of the spine specification (on the left side of the screen) and the selected properties from the specification the user uploaded (on the right side of the screen).
