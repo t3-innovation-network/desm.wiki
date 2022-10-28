@@ -36,7 +36,7 @@ Enter the file name, version, and description.  Then enter the URL of the origin
 
 After entering the URL of the origin, click the "Fetch" button to retrieve the list of predicates.
 
-The list of predicates found in the SKOS file will be displayed beneath the URL.  Select the predicate that indicates the strongest possible match from the list of available predicates.  The value selected here will be used when adding synthetic properties to the spine.
+The list of predicates found in the SKOS file will be displayed beneath the URL.  Select the predicate that indicates the strongest possible match between two properties from the list of available predicates.  The value selected here will be used when adding synthetic properties to the spine.
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180476734-fbfb362c-b669-4a06-9249-b0adb69eedc0.png)</kbd>
 
