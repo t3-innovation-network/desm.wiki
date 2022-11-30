@@ -53,6 +53,8 @@ For each spine term, now there's a row with three cards. The first one with info
 
 The user can select one or more properties from the list in the right side of the screen, and drop into one of these drop zones to indicate that the selected property is going to be mapped against the spine term in the same row as the drop zone in which the property was dropped.
 
+Note that selecting, dragging and dropping more than one properties from the list to one of the drop zones is the only way to map more than one property from a schema to a single spine property. If one or more have already been mapped and the user wishes to add more, it is necessary to remove any previously mapped properties before adding them all in one go.
+
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187101322-e3aa9d00-a0ae-4e73-91ef-4f15f2c667f6.png)</kbd>
 
 ## 4.1.4 Removing a mapped property
