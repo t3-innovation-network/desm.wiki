@@ -40,7 +40,7 @@ The list of domains to be selected, depends on the configuration of the DESM whi
 
 ### 2.1.2 Selecting a file
 
-The tool supports data models based on XML, JSON, RDF and tabular/relational data bases. The schema file can be uploaded as  XSD, JSON-Schema, one of several RDF serializations (including JSON-LD, turtle/TTL, and RDF/XML) or CSV. JSON-Schema must be uploaded as a zip archive. CSV files can be used as a fallback for any data model so long as they have the column headings defined in this [Google spreadsheet](https://docs.google.com/spreadsheets/d/1YXD6wAnpzoWxsv2aw9zrzTY6NmLwmKB-KmmfQMd0Ftw/edit?usp=sharing). 
+The tool supports data models based on XML, JSON, RDF and tabular/relational data bases. The schema file can be uploaded as  XSD, JSON-Schema, one of several RDF serializations (including JSON-LD, turtle/TTL, and RDF/XML) or CSV. JSON-Schema must be uploaded as a zip archive that should include all relevant files so that any `$ref` dependencies can be resolved. CSV files can be used as a fallback for any data model so long as they have the column headings defined in this [Google spreadsheet](https://docs.google.com/spreadsheets/d/1YXD6wAnpzoWxsv2aw9zrzTY6NmLwmKB-KmmfQMd0Ftw/edit?usp=sharing). 
 
 The user can either upload a single file or multiple at once. Each time the `browse` button is clicked, the already attached files are replaced by the new ones.
 
