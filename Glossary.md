@@ -2,7 +2,7 @@ DESM uses some specialist terminology:
 
 **Abstract model:** an entity-relationship model that seeks to encompass the domain covered by all the schemas being mapped.
 
-**Abstract class: **a class in the abstract model.
+**Abstract class:** a class in the abstract model.
 
 **Class:** part of a data model specifying what type of thing an entity is, described according to a schema of properties.
 
