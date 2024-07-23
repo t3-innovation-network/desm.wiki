@@ -1,8 +1,18 @@
-These pages provide information on how to use the DESM Tool once it is installed.
+# Welcome to the DESM Tool Wiki
 
-The Data Ecosystem Mapping Tool (DESM) is a specialized tool for creating, editing, maintaining and viewing crosswalks between data standards from two or more Data Standard Organizations (DSOs). The crosswalks are based on pairwise mapping of terms from the different standards to a "synthetic spine", a schema-neutral synthesis of terms that is created during the mapping. Mappings from terms in one standard to terms in another can then be inferred where their respective mappings to the spine are transitive. An instance of DESM can host several mapping projects and each mapping project can deal with how different standards describe several domains. "Domain" here relates to a type of entity being described, or one or more data classes to which the properties relate. Within a single project several different spines can be created, but only one for each domain being mapped.
+**The Data Ecosystem Mapping Tool (DESM) is a specialized tool for creating, editing, maintaining and viewing crosswalks between data standards from two or more Data Standard Organizations (DSOs).** The crosswalks are based on pairwise mapping of terms from the different standards to a "synthetic spine," a schema-neutral synthesis of terms that is created during the mapping. The "synthetic spine" acts as a neutral framework that helps to understand and relate data across different systems. The conceptual crosswalk diagram below illustrates how properties from different schemas are mapped to the spine. 
 
-The instructions here follow the logical workflow for someone working on a project that has already been set up: 
+![image](https://github.com/user-attachments/assets/c89a7bfa-a7cf-4004-99be-b1d8fdbf7a15)
+
+
+## How the DESM Tool Works:
+The DESM Tool assists in mapping data terms from different standards to a synthetic spine. Organizing terms in this way allows for a clearer understanding of how different terms are connected across various systems, ensuring that data from one standard can seamlessly integrate with another. When terms from one standard are mapped to the synthetic spine, and terms from another standard are also mapped to the same points on this spine, it can be inferred that the terms from both standards are related. This relationship is based on their shared connections to the spine, which acts as a common reference point. 
+
+A single DESM installation can support multiple mapping projects, with each project describing various domains according to different standards. In this context, "domain" refers to the specific category or type of information being described, such as a group of related data classes or associated properties. Multiple spines can be created within a single project, but only one spine can be created for each domain being mapped.
+
+## Getting Started with DESM:
+Follow these step-by-step instructions to begin your data mapping project:
+
 1. [Logging in](https://github.com/t3-innovation-network/desm/wiki/1-Logging-In), starting with what to do when you receive an invite to set up an account for mapping, 
 2. [Start a New Mapping](https://github.com/t3-innovation-network/desm/wiki/2---Start-a-New-Mapping) Uploading the schema files for what you are mapping, 
 3. [Domain Mapping](https://github.com/t3-innovation-network/desm/wiki/3---Domain-Mapping) selecting relevant classes and properties from you schema, 
