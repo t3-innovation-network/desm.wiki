@@ -1,34 +1,58 @@
-To start using the application, an administrator will have to [add the user](https://github.com/t3-innovation-network/desm/wiki/Adding-a-user) to the appropriate DSO using the configuration dashboard.
-When this process is complete, the user will receive a welcome email like the one shown below:
+To begin using the DESM tool, your account first needs to be set up by an administrator. Follow the step-by-step instructions below to activate your account and log in, for new users, and to reset your password, for existing users. 
 
-## Welcome email  
+# For New Users: Account Activation and First-Time Login
 
-<kbd>![Welcome email](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609272462/t3-desm/welcome-email_wucjjk.png)</kbd>
+## Step 0: Administrator Setup
+**1.	Administrator Action**: An administrator must [add you as a user within the DESM tool](https://github.com/t3-innovation-network/desm/wiki/Adding-a-user). This is done through the configuration dashboard where the administrator assigns you to the appropriate Data Standard Organization (DSO).
 
-If the user clicks in the Sign In button, he/she will be directed to the password reset screen to complete the account activation.
+**2.	Confirmation**: Once this setup is complete, you will receive a welcome email indicating that your account is ready for activation.
 
-## Password Reset
+## Step 1: Account Activation
+**1.	Check Your Email**: Look for the welcome email in your inbox. This email contains all the necessary details to start the activation of your account.
 
-<kbd>![Forgot password screen](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273169/t3-desm/forgot-password-screen_dmnay8.png)</kbd>
+![image](https://github.com/user-attachments/assets/cd059766-208f-4c39-8ddb-b3df8c42270a)
 
-When the user fills the input with the correct email, it will receive an email with instructions on how to
-reset its password. The email looks like the image below:
+**2.	Click the Sign In Button**: In the welcome email, click the 'Sign In' button. This action will redirect you to the secure password set up screen, initiating your account activation.
 
-## Forgot Password Email
+## Step 2: Set Up Your Password
+**1.	Select a Strong Password**: On the set-up password screen, choose a new password. Make sure your password includes a combination of lowercase, uppercase characters, numbers, and symbols and is at least 8 characters long. This ensures your password is strong and secure.
 
-<kbd>![Forgot password email](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609272462/t3-desm/forgot-password-email_sio9bw.png)</kbd>
- 
-After clicking in the reset password link inside the email, the user is redirected to the reset password screen
-with a secret token (managed under the hood by the application to ensure the user that the only person that can
-reset its password is someone with access to its email).
+![image](https://github.com/user-attachments/assets/b99b91ce-3361-4303-bc38-a9009d38fa87)
 
-## Reset Password Screen
+## Step 3: Login to the DESM Tool
+**1.	Access the Tool**: With your new password, you can now log in to the DESM tool using your registered email.
 
-<kbd>![Reset password screen](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273339/t3-desm/reset-password-screen_woyn9y.png)</kbd>
+![image](https://github.com/user-attachments/assets/2cb7d455-ab07-48ea-9c80-61bcce2070f3)
+![image](https://github.com/user-attachments/assets/434456a2-906f-4ec6-894c-94d0ac40e5c6)
 
-In the reset password screen, the user is able to selected a new password. This password is validated to be strong
-using an entropy based algorithm. It means that the password is acceptable when it passes a determined number in
-deductibility measure. The combination of lowercase, uppercase characters, numbers and symbols, plus a minimum
-length of 8 characters can help building a strong password.
+Congratulations! You are now ready to use the DESM tool.
 
-Now the user is able to access the DESM tool using the email and the new generated password.
+# For Existing Users: Password Reset
+
+## Step 1: Request Password Reset
+**1.	Password Reset Request**: If you forgot your password or need to reset it, start by clicking the 'Forgot Password' link on the login page.
+
+![image](https://github.com/user-attachments/assets/5984373b-cb5e-4622-9fd6-1f7ebe26d25b)
+
+## Step 2: Verify Your Email
+**1.	Enter Your Email**: You will be prompted to enter your email address to receive reset instructions.
+
+![image](https://github.com/user-attachments/assets/ada4e0ab-0df8-498f-8a4b-e5d25546ca43)
+
+
+## Step 3: Reset Your Password
+**1.	Follow the Link in Email**: Check your email for the password reset link and follow it to the reset password screen.
+
+![image](https://github.com/user-attachments/assets/4cc8ec13-9c4d-4e4a-8832-206364ab77bc)
+
+
+**2.	Set a New Password**: Choose a new strong password on the reset password screen. Make sure your password includes a combination of lowercase, uppercase characters, numbers, and symbols and is at least 8 characters long.
+
+![image](https://github.com/user-attachments/assets/d8f83acb-b608-4af7-83b0-d9f6c6121abc)
+
+## Step 4: Confirm and Login
+**1.	Login with New Password**: After resetting your password, you can log in to the DESM tool using your registered email and the newly set password.
+
+If you encounter any issues during the login process, please contact the system administrator for assistance.
+
+
