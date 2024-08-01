@@ -17,7 +17,7 @@ To begin using the DESM tool, your account first needs to be set up by an admini
 ## Step 2: Set Up Your Password
 **1.	Select a Strong Password**: On the set-up password screen, choose a new password. Make sure your password includes a combination of lowercase, uppercase characters, numbers, and symbols and is at least 8 characters long. This ensures your password is strong and secure.
 
-![image](https://github.com/user-attachments/assets/b99b91ce-3361-4303-bc38-a9009d38fa87)
+![set_pwd_sm_sharper](https://github.com/user-attachments/assets/bf381720-d723-4cc3-ba44-cbd2a2f991eb)
 
 ## Step 3: Login to the DESM Tool
 **1.	Access the Tool**: With your new password, you can now log in to the DESM tool using your registered email.
@@ -48,7 +48,7 @@ Congratulations! You are now ready to use the DESM tool.
 
 **2.	Set a New Password**: Choose a new strong password on the reset password screen. Make sure your password includes a combination of lowercase, uppercase characters, numbers, and symbols and is at least 8 characters long.
 
-![image](https://github.com/user-attachments/assets/d8f83acb-b608-4af7-83b0-d9f6c6121abc)
+![set_pwd_sm_sharper](https://github.com/user-attachments/assets/ae2a17dd-9200-4b16-9cf0-97acd2abf20b)
 
 ## Step 4: Confirm and Login
 **1.	Login with New Password**: After resetting your password, you can log in to the DESM tool using your registered email and the newly set password.
