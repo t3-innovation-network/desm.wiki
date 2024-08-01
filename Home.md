@@ -2,7 +2,7 @@
 
 **The Data Ecosystem Mapping Tool (DESM) is a specialized tool for creating, editing, maintaining and viewing crosswalks between data standards from two or more Data Standard Organizations (DSOs).** The crosswalks are based on pairwise mapping of terms from the different standards to a "synthetic spine," a schema-neutral synthesis of terms that is created during the mapping. The "synthetic spine" acts as a neutral framework that helps to understand and relate data across different systems. The conceptual crosswalk diagram below illustrates how properties from different schemas are mapped to the spine. 
 
-![image](https://github.com/user-attachments/assets/c89a7bfa-a7cf-4004-99be-b1d8fdbf7a15)
+![Images-04](https://github.com/user-attachments/assets/82928555-5798-4df6-8a32-a3ee6f82509e)
 
 
 ## How the DESM Tool Works
