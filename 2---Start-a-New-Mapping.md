@@ -79,6 +79,9 @@ If it is necessary to upload additional concept schemes to include in this mappi
 
 ### 2.2. Uploading additional vocabularies (optional)
 
+**Current Status: Under Development.**
+Please note: This feature is currently under development and may not function as expected. We are actively working to enhance its capabilities and stability.
+
 If the specification file does not contain all2.3. Domain mapping concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label. If you don't need to upload any additional vocabulary files, you can skip this step and proceed to [2.3. Domain mapping](#23-domain-mapping).
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187007225-d374a717-7c5b-431c-ac4d-5cb8ed2a5ead.png)</kbd>
