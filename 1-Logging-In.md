@@ -42,8 +42,8 @@ Congratulations! You are now ready to use the DESM tool.
 
 ## Step 3: Reset Your Password
 **1.	Follow the Link in Email**: Check your email for the password reset link and follow it to the reset password screen.
+![reset_email_yourname_sm](https://github.com/user-attachments/assets/fd49a3dc-d4c5-40ee-ba23-47214d422fc3)
 
-![image](https://github.com/user-attachments/assets/4cc8ec13-9c4d-4e4a-8832-206364ab77bc)
 
 
 **2.	Set a New Password**: Choose a new strong password on the reset password screen. Make sure your password includes a combination of lowercase, uppercase characters, numbers, and symbols and is at least 8 characters long.
