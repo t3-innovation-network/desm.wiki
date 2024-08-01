@@ -10,7 +10,7 @@ To begin using the DESM tool, your account first needs to be set up by an admini
 ## Step 1: Account Activation
 **1.	Check Your Email**: Look for the welcome email in your inbox. This email contains all the necessary details to start the activation of your account.
 
-![image](https://github.com/user-attachments/assets/cd059766-208f-4c39-8ddb-b3df8c42270a)
+![desm_invite_email_t3_sm](https://github.com/user-attachments/assets/9be699c1-9941-4880-8d21-e504a019428d)
 
 **2.	Click the Sign In Button**: In the welcome email, click the 'Sign In' button. This action will redirect you to the secure password set up screen, initiating your account activation.
 
