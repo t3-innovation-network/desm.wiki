@@ -66,7 +66,7 @@ This step will be omitted if only one domain/class is found in the file.
 **Current Status: Under Development.**
 Please note: This feature is currently under development and may not function as expected. We are actively working to enhance its capabilities and stability.
 
-If the specification file does not contain all Domain mapping concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label. If you don't need to upload any additional vocabulary files, you can skip this step and proceed to [Step 8: Finalize the Upload and Proceed to Domain Mapping](https://github.com/t3-innovation-network/desm/wiki/2-Start-a-New-Mapping#step-8-Finalize-the-Upload-and-Proceed-to-Domain-Mapping).
+If the specification file does not contain all Domain mapping concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label. If you don't need to upload any additional vocabulary files, you can skip this step and proceed to [Step 8: Finalize the Upload and Proceed to Domain Mapping](https://github.com/t3-innovation-network/desm/wiki/2---Start-a-New-Mapping#step-8-finalize-the-upload-and-proceed-to-domain-mapping).
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187007225-d374a717-7c5b-431c-ac4d-5cb8ed2a5ead.png)</kbd>
 
