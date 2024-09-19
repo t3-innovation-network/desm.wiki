@@ -1,88 +1,72 @@
-The process of creating a new mapping involves the following steps:
+# Section 2: Start a New Mapping
+Starting a new mapping involves a series of steps outlined below. Follow this guide to initiate a new mapping project.
+## Step 1: Initiate New Mapping
 
-* [2.1. Uploading a specification file](#21-uploading-a-specification-file)
-  * [2.1.1 Selecting a domain](#211-selecting-a-domain)
-  * [2.1.2 Selecting a file](#212-selecting-a-file)
-  * [2.1.3 Selecting classes](#213-selecting-classes)
-  * [2.1.4 Previewing the file](#214-previewing-the-file)
-* [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies-optional)
-* [2.3. Completing the upload](#23-completing-the-upload)
+1. **Access New Mapping**: Start by navigating to the "New Mapping" button located in the top navigation bar or at the bottom left side of your screen.
 
+![Screenshot1](https://github.com/user-attachments/assets/b4de8d00-1a66-466b-ae96-4fc100b744b9)
 
-These steps are outlined below.
+##  Step 2: Enter Mapping Details
+1. **Fill in Mapping Information**: On the next screen, enter the necessary details for your new mapping:
+* **Name of Specification**: Enter a unique name for this mapping.
+* **Version**: Specify the version of the specification you are working on.
 
-## 2.1 Uploading a specification file
+![Screenshot3](https://github.com/user-attachments/assets/1e833f74-43d4-43c2-979d-35c405efe651)
 
-The user can start by pressing the "New Mapping" button in the top navigation bar or the bottom left side of the screen.
+## Step 3: Select Domain
+1. **Choose Domain**: Select the domain you are mapping your specification to, such as "Credential" or "Organization." Green highlighting indicates that a synthetic spine has previously been created for that domain.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/186999631-8ec4efcc-c48c-4b2f-ae56-e12bc5ea744f.png)</kbd>
+**Note**: A synthetic spine aggregates all properties from specifications across all DSOs. If no suitable match exists for a property, you may create a new synthetic property and map directly to it.
 
-On the following screen, fill in the information for the following fields:
-
-* Name of your specification
-* Version
-* Use case (must be a valid URL)
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187000877-09f9597c-fb9f-430b-88aa-aad4af1701da.png)</kbd>
-
-### 2.1.1 Selecting a domain
-
-Next, select the domain that you are mapping your specification to.
-
-In the image below, we have selected "Credential" as the domain we are mapping to.  This image also shows "Organization" in green which indicates that a synthetic spine has previously been created for that domain.
-
-**Please note:**  A synthetic spine is the aggregation of all properties from all specifications across all DSOs.  When a wants to map a property to the spine, and no suitable match exists, the user may then create a new synthetic property in the spine and map directly to it. In cases where no spine has previously been created, all properties in the specification will automatically be added to the spine (essentially creating a spine which is a duplicate of the specification being uploaded).  In this case, all elements that were added to the spine will automatically be mapped to the spine using the closest match mapping predicate (in most cases "Identical"). 
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187001228-992ef7b5-72e5-401b-b017-3fd617869c48.png)</kbd>
+* If no synthetic spine exists for the selected domain, the DESM tool will automatically create one using all properties from your uploaded specification. This newly created spine essentially mirrors the specification being uploaded.
+* Upon creation of the spine, all elements within it will be automatically mapped to the closest matching properties, typically using the "Identical" mapping predicate. This automatic mapping simplifies the initial setup and ensures that every property is accounted for in the spine.
+ 
+![Screenshot4](https://github.com/user-attachments/assets/2d76a01a-8ce5-4e47-a5ed-9a4bfc10a695)
 
 
-The list of domains to be selected, depends on the configuration of the DESM which was set up by your system administrator.
+The domains available for selection are determined by the DESM configuration set by your system administrator.
 
-### 2.1.2 Selecting a file
+## Step 4: Upload Specification File
+1. **File Selection**: You can upload data models based on XML, JSON, RDF, or tabular/relational databases. Acceptable formats include XSD, JSON-Schema, various RDF serializations (including JSON-LD, turtle/TTL, and RDF/XML), or CSV. 
+* **JSON-Schema Uploads**: JSON-Schema files must be uploaded as a zip archive to include all related files. This is necessary to resolve any $ref dependencies effectively.
+* **CSV as a Fallback**: CSV files can serve as a fallback for any data model, provided they include column headings as defined in this [Google spreadsheet](https://docs.google.com/spreadsheets/d/1YXD6wAnpzoWxsv2aw9zrzTY6NmLwmKB-KmmfQMd0Ftw/edit?usp=sharing) 
 
-The tool supports data models based on XML, JSON, RDF and tabular/relational data bases. The schema file can be uploaded as  XSD, JSON-Schema, one of several RDF serializations (including JSON-LD, turtle/TTL, and RDF/XML) or CSV. JSON-Schema must be uploaded as a zip archive that should include all relevant files so that any `$ref` dependencies can be resolved. CSV files can be used as a fallback for any data model so long as they have the column headings defined in this [Google spreadsheet](https://docs.google.com/spreadsheets/d/1YXD6wAnpzoWxsv2aw9zrzTY6NmLwmKB-KmmfQMd0Ftw/edit?usp=sharing). 
+2. **File Upload**: Click the `Browse` button to select and upload your schema file(s). You can upload a single file or multiple files at once. (Note that clicking the `Browse` button again will replace any previously attached files with the new selection.) After selecting your files, review the file details to confirm that the correct files have been uploaded before proceeding. 
 
-The user can either upload a single file or multiple at once. Each time the `browse` button is clicked, the already attached files are replaced by the new ones.
+![Screenshot5](https://github.com/user-attachments/assets/3d7a3241-1d99-49c2-b8ae-ef416cab4725)
+
+To start the upload process, click the round red button with a right arrow.
+
+ 
+![Screenshot6](https://github.com/user-attachments/assets/6d4e07f5-34a2-4d47-a676-93da3fd60051)
 
 
-Once the files are selected, the user can preview the details to validate these are the intended ones:
+## Step 5: Select Domains/Classes for Mapping
+After uploading your specification files, the DESM tool automatically detects and lists the domains (or classes, depending on the structure of the data standards being used) found within those files. Follow these steps to select the domains (or classes, as applicable) you wish to include in your mapping:
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187003322-6b4e6596-7fbc-4a5d-a5a4-06cc5e29aa8f.png)</kbd>
+1. **View Detected Domains/Classes**: The list shows all domains/classes detected in your uploaded files (e.g., domains such as "Competency," "Concept Scheme," etc.; or, classes, such as C200001, C200002, etc.).  
+ 
+![Screenshot7a](https://github.com/user-attachments/assets/b591edf4-54a9-4bc7-9f6a-72ae3335f82f)
 
-After selecting the file(s) to be uploaded, click the rounded orange button with a right arrow to start the upload process:
+2. **Choose Domains/Classes**: Select one or more domains/classes from the list that are relevant to your mapping project. This selection determines which data elements you will work with in subsequent mapping steps. 
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187003552-c3d441c9-d6af-49a2-ac21-ed6e18458e4c.png)</kbd>
+* **Use the Search Box**: If the list of classes is extensive, use the search box to filter and quickly find specific classes.
+Once you have selected the desired classes, click `Done Selecting` to continue.
 
-### 2.1.3 Selecting classes
+![Screenshot8](https://github.com/user-attachments/assets/6894fad0-82ca-4c5c-960b-34a9100676a0)
 
-Once the file/s has been uploaded, the tool will perform a check on the detected properties and classes found in the uploaded file in order to determine whether there are more than one [rdfs:Class](https://www.w3.org/TR/rdf-schema/#ch_class) in the uploaded file/s. If multiple classes are found, the user will be prompted to select one or more of these classes to include in the mapping.
+This step will be omitted if only one domain/class is found in the file.
 
-If the number of classes is very large, the search box at the top may be used to filter the list.  Once the desired classes have been selected, click "Done Selection" to continue.
+## Step 6: Complete File Setup
+1. **Preview**: The tool will convert the selected domains/classes and their properties into JSON-LD and display a preview. (The preview is in JSON-LD regardless of the original format of the source file.) 
+ 
+![Screenshot9a](https://github.com/user-attachments/assets/cdb4f6d8-ce98-48be-a6d3-7643c5a79625)
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187004940-90fbcca0-aaf2-43b1-bf33-9052d5f808bc.png)</kbd>
-
-If only 1 class is found in the file, the above step will be skipped.
-
-### 2.1.4 Previewing the file
-
-After the classes in the previous step are selected, the tool will then convert those classes, their properties, and any concept schemes found in the file into JSON-LD and display a preview. (The preview is in JSON-LD regardless of the original format of the source file.)
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187005799-d46047b0-6bc4-4258-9041-dfdb9a27eb2a.png)</kbd>
-
-There is a radio button above the preview area where users can select which part of the imported file they wish to view: The specification and its properties, or one of the imported concept schemes.  The JSON displayed in the preview screen will change depending on which item is selected.
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187005851-dcb0ff0b-ed77-4a20-ad96-2d065aff4b69.png)</kbd>
-
-In the image above the Publication Status Concept Scheme has been selected. If the user does not wish to import this concept scheme, it may be deleted by clicking the trash can icon on the right side of the screen.
-
-If it is necessary to upload additional concept schemes to include in this mapping, proceed to the next section [2.2. Uploading additional vocabularies](#22-uploading-additional-vocabularies-optional) for instructions on how to do this. Otherwise click `Looks Good` and then proceed to [2.3. Completing the upload](#23-completing-the-upload).
-
-### 2.2. Uploading additional vocabularies (optional)
-
+## Step 7: Uploading Additional Vocabularies (Optional)
 **Current Status: Under Development.**
 Please note: This feature is currently under development and may not function as expected. We are actively working to enhance its capabilities and stability.
 
-If the specification file does not contain all2.3. Domain mapping concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label. If you don't need to upload any additional vocabulary files, you can skip this step and proceed to [2.3. Domain mapping](#23-domain-mapping).
+If the specification file does not contain all Domain mapping concept schemes that you wish to include in the mapping, you may upload additional vocabulary files by clicking the `Add Vocabulary` label. If you don't need to upload any additional vocabulary files, you can skip this step and proceed to [Step 8: Finalize the Upload and Proceed to Domain Mapping](https://github.com/t3-innovation-network/desm/wiki/2-Start-a-New-Mapping#step-8-Finalize-the-Upload-and-Proceed-to-Domain-Mapping).
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187007225-d374a717-7c5b-431c-ac4d-5cb8ed2a5ead.png)</kbd>
 
@@ -98,10 +82,26 @@ Enter the Name and URL and then click `Fetch`. Any concept schemes found in the 
 
 ![image](https://user-images.githubusercontent.com/2940423/187007573-d87f83b4-86ae-4d2e-a197-5989fefddf99.png)
 
-When you are finished uploading any additional vocabulary files, click `Looks Good` and then proceed to [2.3. Completing the upload](#23-completing-the-upload).
+## Step 8: Finalize the Upload and Proceed to Domain Mapping
+1. **Confirm Mapping**: Once all settings are adjusted and validated, click `Looks Good` to finalize the upload.
 
-## 2.3. Completing the upload
+![Screenshot10](https://github.com/user-attachments/assets/774f91ee-3788-4075-bade-ba9615c945ef)
 
-Upon completing the prior steps, the desired properties and concept schemes will be imported into the DESM tool, and the new mapping has been created. The mapping will have been marked "Uploaded" in the "View Mappings" screen of the tool indicating that the mapping is ready to proceed with Domain Mapping.  If you exit the tool at this point, your work will be saved and you can resume editing later by visiting the "View Mappings" screen.
+* **Completion**: The mapping is now marked as "Uploaded" on the "View Mappings" screen, indicating it is ready for further action. 
 
-You are now ready to proceed to [Domain Mapping](3---Domain-Mapping).
+ 
+![Screenshot12](https://github.com/user-attachments/assets/53ed3730-b7b2-4646-a828-9a162b3aaa59)
+
+2. **Next Steps**: With the mapping uploaded, you are ready to proceed to the [Domain Mapping](https://github.com/t3-innovation-network/desm/wiki/3---Domain-Mapping) phase. Your work will be saved if you exit the tool at this point, and you can resume editing at a later time by visiting the "View Mappings" screen.
+
+
+
+
+
+
+
+
+
+
+
+
