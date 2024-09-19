@@ -1,4 +1,3 @@
-# Section 2: Start a New Mapping
 Starting a new mapping involves a series of steps outlined below. Follow this guide to initiate a new mapping project.
 ## Step 1: Initiate New Mapping
 
