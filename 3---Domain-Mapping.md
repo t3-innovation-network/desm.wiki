@@ -1,77 +1,65 @@
-Now that the classes and concept schemes have been determined and successfully uploaded, it is time to select the properties that will be mapped to the domain.  In this screen we are not doing fine grained mapping of one property to another. We are simply selecting the properties that we wish to include in the mapping because not all properties in a specification may be needed for a particular mapping. We do this in order to keep the detail mapping screens manageable in size.
+After successfully uploading the classes and concept schemes, the next step is to select the properties for the mapping. This stage focuses on choosing which properties to include, as not all properties in a specification are necessary for every mapping. Selecting only the relevant properties helps streamline the mapping process and keeps the detail mapping screens clear and manageable.
 
-**There are two ways to access the screen for mapping properties to a domain:**
+**Accessing Domain Mapping:**
+ 1. **Automatic Transition**: After [completing the upload process](https://github.com/t3-innovation-network/desm/wiki/2---Start-a-New-Mapping#step-8-finalize-the-upload-and-proceed-to-domain-mapping) step on page [2 Start a New Mapping](https://github.com/t3-innovation-network/desm/wiki/2---Start-a-New-Mapping), you will automatically be directed to the Domain Mapping screen.
+ 2. **Manual Access**: Alternatively, you can navigate to the "View Mappings" screen and click on the _stacked layers_ <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon to start domain mapping.
 
-1. Automatically upon [2.3. Completing the upload](2---Start-a-New-Mapping#23-completing-the-upload).
-2. By navigating to the "View Mappings" screen and clicking the <kbd>![image](https://user-images.githubusercontent.com/2940423/187082860-9b7a92ac-67f0-4597-b613-2bf40c15aff6.png)</kbd> icon.
+**Steps for Domain Mapping:**
+## Step 1: Select Properties for Mapping
+1. **Property Selection Interface**: Properties available for mapping appear on the right. Users may select one or more properties at a time. <br/>
 
-**There are 4 steps involved in domain mapping:**
+* **Search and Filtering**: Use the search box at the top of the screen to quickly find properties. This is useful when dealing with a large number of properties. <br/><br/><br/>
 
-* [3.1 Dragging and dropping properties](#31-dragging-and-dropping-properties)
-  * [3.1.1 Selecting a property](#311-selecting-a-property)
-  * [3.1.2 Deselecting a property](#312-deselecting-a-property)
-  * [3.1.3 Moving properties](#313-moving-properties)
-* [3.2 Editing properties (optional)](#32-editing-properties-optional)
-* [3.3 Saving changes](33-saving-changes)
-* [3.4 Finalizing the domain mapping](34-finalizing-the-domain-mapping)
+ 
+![Screenshot1](https://github.com/user-attachments/assets/b67ce302-50c6-4bef-b8d3-fe9f9b3b24f3) 
+<br/><br/><br/>
 
-## 3.1 Dragging and dropping properties
+***
 
-When starting to map properties to a domain, the following screen is displayed. The properties available for mapping will be displayed on the right side of the screen. Each of the desired properties should be selected and dragged to the left side of the screen and dropped in the section that displays "Drag a matching property here".
+2. **Select / Deselect Properties**: Select the desired properties by clicking on the _cross-arrow_ icon 
+<kbd>![cross_arrow_rounded_sm](https://github.com/user-attachments/assets/534ec132-2e0f-4e79-9a10-ddb79f0b1229)</kbd>
+  located at the top left corner of each property's card. A single click marks a property as selected, and it will be highlighted in red and moved to the top of the list on the right.<br/><br/>
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187099824-a1a30cb9-a9a4-4ca6-aca8-803ecfbb005b.png)</kbd>
+![Screenshot2](https://github.com/user-attachments/assets/ba773734-70f0-4fec-aa49-619c3afd5f3b)
 
-A search box at the top of the screen can be used to filter the properties on the right.
+***
+To deselect a property that has not yet been mapped to the domain, simply click on the on the _cross-arrow_ icon again. If a property has already been mapped to the domain (dragged to the left side of the screen), then click the x icon on the left side of the property card as shown below.
+<br/><br/>
 
-Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
+![Screenshot4](https://github.com/user-attachments/assets/64804f94-5e0b-4f0d-aa7e-9511b499d724)<br/><br/>
+![Screenshot5](https://github.com/user-attachments/assets/05c1c653-e7ed-4d70-aa28-c926c2b006a5)
 
+***
+You can also quickly select or deselect all properties at once by clicking on the `Select (Deselect) All`. <br/><br/>
 
-### 3.1.1 Selecting a property
+![Screenshot3a](https://github.com/user-attachments/assets/66ee4cd4-eb55-4200-90b7-e5baca46c6ec) <br/><br/><br/>
 
-Users may select one or more properties at a time.
+***
 
-A single click marks a property as selected, and it will be highlighted in orange and moved to the top of the list on the right.
+3. **Move the Properties**: Once selected, drag the properties to the left side into the area labeled "Drag a matching property here."<br/><br/><br/>
+ 
+![Screenshot6](https://github.com/user-attachments/assets/8de03b7a-967e-41cc-8693-c5fff70f5993) <br/><br/><br/>
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187084051-7ecdbd18-beca-4cd4-9915-19a14daca73a.png)</kbd>
+   * **Hide Mapped Properties Option**: Use the checkbox to hide already mapped properties to simplify your view. <br/><br/><br/>
 
+![Screenshot7](https://github.com/user-attachments/assets/5f388da0-37a0-4373-acc3-8f2020417b7c) <br/><br/><br/>
 
-### 3.1.2 Deselecting a property
+## Step 2: Edit Properties (Optional)
+1. **Edit Property Details**: To edit properties before the final mapping, click the _edit (pencil)_ icon <kbd>![image](https://user-images.githubusercontent.com/2940423/187085221-2d5fe264-d477-4238-9534-a849f4df8612.png)</kbd> within the property card.
+* **View and Modify**: Editable details of the property will be displayed, and you can make necessary adjustments. Any changes will appear in the Raw window. <br/><br/><br/>
 
-If the property that you wish to deselect has not yet been mapped to the domain, then a simple single click of the mouse on the property will cause it to be deselected.
+![Screenshot8](https://github.com/user-attachments/assets/c7a85680-030b-4f21-acb1-ada761901e75) <br/><br/>
+![Screenshot9](https://github.com/user-attachments/assets/4b7e3f7a-c7b5-442a-b7f8-1f8592d3aaff)
 
-However, if a property has already been mapped to the domain (dragged to the left side of the screen), then it is necessary to click the `x` icon on the left side of the property card as shown below.
+<br/><br/>
+2. **Add Vocabulary (if needed)**: If additional vocabularies are necessary, click `Add Vocabulary` and follow the instructions as detailed in [Uploading Additional Vocabularies (Optional)](https://github.com/t3-innovation-network/desm/wiki/2---Start-a-New-Mapping#step-7-uploading-additional-vocabularies-optional) step on page [2 Start a New Mapping](https://github.com/t3-innovation-network/desm/wiki/2---Start-a-New-Mapping). <br/><br/><br/>
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187084445-f25c2c9a-95fa-4329-8d0e-8d54f98e7ca9.png)</kbd>
+## Step 3: Save Changes 
+If you wish to save the interim changes without completing the domain mapping, click `Save Changes`. This saves your progress to continue later, without altering the mapping status. <br/><br/><br/>
+![Screenshot10](https://github.com/user-attachments/assets/8f3a4925-9191-4976-84d1-24405573f748) <br/><br/>
 
-
-### 3.1.3 Moving properties
-When all desired properties have been selected, clicking on any one of them and dragging the entire list to the left will cause all selected properties to be moved at one time.
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187008640-9c73c85d-254c-4772-80b1-431562be2f44.png)</kbd>
-
-After dragging and dropping some of the properties to the left, the number of properties added will be displayed at the top left of the screen.
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187008778-5fa52ef8-f2bd-4e3e-b47f-d08520e96d9b.png)</kbd>
-
-Additionally, the `Hide mapped properties` checkbox at the top right corner of the screen can be used to hide any properties that have already been added. This keeps the list of properties easier to manage.
-
-
-## 3.2 Editing properties (optional)
-
-If desired, a user may view and make changes to the attributes associated with a property prior to mapping that property to the domain.
-
-In order to do this, click the <kbd>![image](https://user-images.githubusercontent.com/2940423/187085221-2d5fe264-d477-4238-9534-a849f4df8612.png)</kbd> icon within the property card.
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187085181-642f14f7-037c-450d-91e2-30849500c093.png)</kbd>
-
-The property details will be displayed and can be edited.  Changes are reflected in the `Raw window`.  If needed, additional vocabularies can be uploaded by clicking `Add Vocabulary` and following the instructions for [2.2. Uploading additional vocabularies (optional)](2---Start-a-New-Mapping#22-uploading-additional-vocabularies-optional).
-
-<kbd>![image](https://user-images.githubusercontent.com/2940423/187085353-bed7a3a0-c984-4105-9743-338350274156.png)</kbd>
-
-## 3.3 Saving changes
-If the user needs to save changes but is not finished with the domain mapping, the button `Save Changes` will save the changes to our records, so the user can resume later and continue working.  The mapping status will remain unchanged.
-
-## 3.4 Finalizing the domain mapping
-When finished dragging all desired properties to the left side of the screen, the mapping can be finalized (i.e. marked as `In-Progress`) meaning that it is now possible to advance to the next stage of the mapping process: Property Mapping. This is achieved by clicking on the `Done Domain Mapping` button.
-
-Now the mapping status will be set to `In-Progress`, and the user will be directed to the [4 Property Mapping](4---Property-Mapping) screen.
+ 
+## Step 4: Finalize Domain Mapping 
+Once all desired properties are dragged to the mapping area, finalize the mapping by clicking `Done Domain Mapping`. This marks the mapping as 'In-Progress' and allows you to proceed to the next stage, the [4 Property Mapping](https://github.com/t3-innovation-network/desm/wiki/4---Property-Mapping). <br/><br/><br/>
+ 
+![Screenshot11](https://github.com/user-attachments/assets/ffbcd71e-1878-4d8e-9301-bfb41d59bdb8)
