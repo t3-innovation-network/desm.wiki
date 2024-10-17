@@ -1,4 +1,7 @@
 # Description
+**Current Status: Under Development.**
+Please note: This feature is currently under development and may not function as expected. We are actively working to enhance its capabilities and stability.
+
 All the resources in the DESM tool can be accessed as JSON-LD through the `resources api`. The following root endpoints are available to use:
 
 ## Abstract Class Sets
