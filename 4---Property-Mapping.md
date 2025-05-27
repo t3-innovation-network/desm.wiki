@@ -89,7 +89,7 @@ The user can change the mapping predicate previously assigned to an alignment by
 
 <kbd>![image](https://user-images.githubusercontent.com/2940423/187103102-e265714c-6105-4001-a55f-781cbadd5262.png)</kbd>
 
-## 4.3 Adding synthetic elements to the spine
+## 4.3 Adding elements to the synthetic spine
 
 If there are properties in your specification that do not map to any existing property in the spine, then it is necessary to add your elements to the spine.  
 
