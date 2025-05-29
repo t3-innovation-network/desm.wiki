@@ -65,7 +65,7 @@ In order to remove a property that has been mapped, simply click the `X` icon at
 
 ## 4.2 Selecting a mapping predicate
 
-When creating or editing an alignment in DESM, you will need to select a mapping predicate to describe the relationship between the source schema property and the spine property. A mapping predicate must be chosen for every property in the spine even if there is not a match in the specification being mapped. In cases where there is no match, select the "No Match" mapping predicate.
+When creating or editing an alignment in DESM, you will need to select a mapping predicate to describe the relationship between the source schema property and the spine property. 
 
 The following mapping predicates are available:
 
@@ -86,6 +86,8 @@ The following mapping predicates are available:
 * **Concept** – The relationship is only conceptual; no direct or simple transformation is possible.
 
 * **No Match** – No appropriate match exists in the spine for the property being mapped.<br/>
+
+A mapping predicate must be chosen for every property in the spine even if there is not a match in the specification being mapped. In cases where there is no match, select the "No Match" mapping predicate.<br/>
 
 Select a mapping predicate for each property in the spine using the dropdown in the center of the screen:
 
