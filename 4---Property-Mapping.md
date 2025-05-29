@@ -65,9 +65,111 @@ In order to remove a property that has been mapped, simply click the `X` icon at
 
 ## 4.2 Selecting a mapping predicate
 
-Select a mapping predicate for each property in the spine using the dropdown in the center of the screen.
+When creating or editing an alignment in DESM, you will need to select a mapping predicate to describe the relationship between the source schema property and the spine property. A mapping predicate must be chosen for every property in the spine even if there is not a match in the specification being mapped. In cases where there is no match, select the "No Match" mapping predicate.
 
-A mapping predicate must be chosen for every property in the spine even if there is not a match in the specification being mapped. In cases where there is no match, select the "No Match" mapping predicate.
+The following mapping predicates are available:
+
+* **Identical** – The definition is identical in wording and intent.
+
+* **Reworded** – The definition is identical in intent but reworded; the properties are equivalent.
+
+* **Inverse** – The spine term and the term being mapped are exact inverses of each other.
+
+* **Similar** – The definition is similar in intent, but with significant wording differences.
+
+* **Transformed** – A simple data transform will yield a value for the spine term. For example, values from multiple source fields may need to be concatenated or reformatted. When using this predicate, you should describe the transformation logic using the Transform to Spine and/or Transform from Spine fields in the transformation pop-up window.
+
+* **Has sub-property** – The spine term has a broader definition that includes the mapped term as a specific case.
+
+* **Sub-property** – The spine term has a narrower definition than the mapped term.
+
+* **Concept** – The relationship is only conceptual; no direct or simple transformation is possible.
+
+* **No Match** – No appropriate match exists in the spine for the property being mapped.<br/>
+
+Select a mapping predicate for each property in the spine using the dropdown in the center of the screen:
+
+<kbd>![image](https://github.com/user-attachments/assets/c3f3e82e-1c66-43f1-8ea1-e0a5875b678e)</kbd>
+
+
+### Using the Transformed Predicate
+If you select Transformed, you are expected to describe how the value needs to be adjusted to align with the spine term. This can take the form of either:
+
+A **literal transformation**, such as reformatting a string, changing case, or combining multiple values using a transformation language like [OpenRefine GREL](https://openrefine.org/docs/manual/grelfunctions).
+
+A **conceptual transformation**, where the source and spine properties differ structurally or semantically (e.g., one expects a literal string, the other a reference object).
+
+### ↔️ Transform to/from Spine
+
+In the transformation pop-up window:
+
+Use Transform to Spine to describe how to convert the source value into the spine format.
+
+Use Transform from Spine if needed to describe how to convert a spine value into the expected format of the target schema.    
+
+**🔹 Literal Transformation**
+
+Because data may be stored in various formats (e.g., JSON, XML, CSV), there is no single ideal syntax for all use cases. We suggest the following approach:
+
+•	Use **JsonPath** (for JSON) or **XPath** (for XML) to locate and extract the values that require transformation.  
+•	Use [OpenRefine GREL functions](https://openrefine.org/docs/manual/grelfunctions) to define the operations that transform the extracted values.
+
+**Example:**
+
+Suppose your source JSON object is:
+```
+{
+  "fullName": "DOE, JOHN"
+}
+```
+
+To extract and transform the name to proper case:  
+
+•	**JsonPath** expression: `$.fullName`  
+•	**GREL** transformation: `value.toLowercase().split(",").reverse().join(" ").toTitlecase()`  
+•	**Result**: "John Doe"  
+
+This transformation can now populate a target property like personName in the correct format.
+
+**🔹 Conceptual Transformation**
+
+Because mappings may involve different data formats or semantics, there is no single transformation language that fits all cases. 
+We suggest the following:  
+
+•	Use **JsonPath** (for JSON) or **XPath** (for XML) to locate values, if working with actual data structures.  
+•	Use [OpenRefine GREL functions](https://openrefine.org/docs/manual/grelfunctions) when literal transformation logic is needed (e.g., string reformatting).  
+•	For conceptual transformations, such as those between ontologies, use a narrative or structured expression to describe the logic of the transformation needed for semantic alignment.  
+
+**Example:**  
+Explains how a structured reference (an object) is conceptually transformed into a flat literal string to meet the CTDL expectation.
+
+**Context:**
+
+Mapping from CEDS Ontology → CTDL, for the property:  
+•	Source: Has Organization Name (an object)  
+•	Target: ceterms:name (expects rdf:langString)  
+
+**Transformation Expression:**  
+Locate the organization name using `$.organization.OrganizationName.Name` and convert it to proper case using `value.toTitlecase()` before assigning to `ceterms:name`.  
+
+**Transformation Logic**:  
+
+Extract the value of the OrganizationName object (e.g., its "Name" field) and supply it as a plain language string for ceterms:name.  
+
+- **_JsonPath Expression (to locate the source value)_**:  
+
+`$.organization.OrganizationName.Name`  
+
+This assumes the source structure has an embedded OrganizationName object with a Name field.  
+
+- **_GREL Expression (to perform the transformation)_**:  
+
+`value.toTitlecase()`
+
+- **Result**: "Doe High School"  
+
+
+This GREL expression converts the string to proper case, useful if the original value was stored as uppercase or inconsistent formatting (e.g., "DOE HIGH SCHOOL" → "Doe High School").   <br/><br/>
 
 ## 4.2.1 Adding a comment (optional)
 
