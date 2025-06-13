@@ -1,4 +1,4 @@
-![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
+Mappings that have been published are viewable by anyone by clicking on the view shared mappings button and selecting the mapping project. It is also possible to download machine-readable versions of the mappings. Accessing the mapping data via API is covered in a [separate section](../How-to-use-the-resources-API) of this wiki.
 
 # Spine property mappings
 
@@ -27,4 +27,8 @@ The information can be filtered and ordered by different criteria
 
 The information the user worked with in the edit term and during all the mapping process, is displayed in the cards.
 
-## And that's it!
+# Machine Readable Output
+
+Mapping outputs can be exported in a machine readable format by clicking on the ![image](https://github.com/user-attachments/assets/a2ca2b9c-b341-4956-923e-74c89c6fd88c) icon in the control bar on the View Mappings page.  The mappings may be exported for any or all of the abstract classes in JSON-LD or Turtle (ttl, Terse Triple Language) RDF, or in CSV format. 
+
+The RDF data model that is used for the JSON-LD and Turtle is [documented on the DESM Solutions](https://desmsolutions.org/ns/) site, which also hosts RDF vocabulary definition files for the terms used. 
