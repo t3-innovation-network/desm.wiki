@@ -73,7 +73,7 @@ Click "Next"
 
 Enter the file name, version, and description.  Then enter the URL of the origin file.  The URL should point to a valid SKOS file containing the abstract classes for the profile.  
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180477359-c62ef287-58b2-4f5b-8f9c-899a15950e04.png)</kbd>
+<kbd><img width="1063" height="788" alt="step3" src="https://github.com/user-attachments/assets/ef99220f-3ea0-4aa1-bd0a-61907be2e6cf" /></kbd>
 
 After entering the URL of the origin, click the "Fetch" button to retrieve the list of abstract classes.
 
