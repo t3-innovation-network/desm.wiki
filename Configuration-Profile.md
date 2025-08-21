@@ -32,6 +32,7 @@ Enter the profile name, description, and if desired, manually update the created
 
 Enter the file name, version, and description.  Then enter the URL of the origin file.  The URL should point to a valid SKOS file containing the mapping predicates for the profile.  
 
+
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180476169-767da097-b6b0-4413-80b1-64aa634f18ba.png)</kbd>
 
 After entering the URL of the origin, click the "Fetch" button to retrieve the list of predicates.
@@ -41,6 +42,30 @@ The list of predicates found in the SKOS file will be displayed beneath the URL.
 <kbd>![image](https://user-images.githubusercontent.com/2940423/180476734-fbfb362c-b669-4a06-9249-b0adb69eedc0.png)</kbd>
 
 Click "Next"
+
+### 2.1:  Recommended DESM mapping predicates
+
+**Note:** DESM provides a canonical set of mapping predicates. We recommend choosing from the predicates below when creating an alignment; each predicate is listed with its preferred label and short definition. If you want DESM to present these as the default predicate choices, point the Step 2 "Origin URL" to `https://desmsolutions.org/concepts/mappingPredicates.ttl` and click **Fetch**; DESM will display the predicates from that file.  
+
+**DESM recommended predicates**
+
+- **Identical:** "The definition is identical in wording and intent."  
+
+- **Reworded:** "The definition is identical in intent but reworded; the properties are equivalent."  
+
+- **Inverse:** "The spine term and the term being mapped are exact inverses of each other."  
+
+- **Similar:** "The definition is similar in intent, but with significant wording differences."  
+
+- **Transformed:** "A simple data transform will yield a value for the spine term; for example, concatenating values from several properties being mapped. Describe the transform in a comment on the alignment."  
+
+- **Has sub-property:** "The term in the spine has a broader definition, covering all of the cases where the term being mapped would be used and more."  
+
+- **Sub-property Of:** "The term in the spine has a narrower definition, covering a subset of the cases where the term being mapped would be used."  
+
+- **Concept:** "The definition is related only at a conceptual level, no simple transformation can render the data from one to the other."  
+
+- **No Match:** "There is no match for the spine term in the schema being mapped."  
 
 ## Step 3: Enter the Abstract Classes
 
