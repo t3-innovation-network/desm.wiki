@@ -94,8 +94,8 @@ Repeat the steps below for each DSO that will be using the configuration profile
 
 2. Note that the 3 round icons at the top of the screen are the navigation menu allowing the user to input general information about the DSO, create agents (users), and optionally add schema files. Hover over each icon to see which area it links to.  Enter the DSO name and the primary email address associated with the DSO. Optionally enter the description, home page URL, and standards page URL for the DSO.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180479437-8a814d6f-8b86-4a1d-9b8f-4ed60541b714.png)</kbd>
-
+<kbd><img width="1063" height="826" alt="step4" src="https://github.com/user-attachments/assets/f481d600-c0ea-477b-a801-2b4aa87d44dc" /></kbd>
+ 
 ### Add New Agents (Users)
 
 1. Click the "Agents" button to view and manage the list of users assigned to the DSO: 
