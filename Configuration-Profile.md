@@ -26,7 +26,7 @@ To create a new configuration profile, click the "Add a Configuration Profile" b
 
 Enter the profile name, description, and if desired, manually update the created and updated date fields. Click "Next".
 
-<kbd><img width="1063" height="878" alt="step1sm" src="https://github.com/user-attachments/assets/cffd8a70-0608-4a4c-920c-df2224a519dc" /></kbd>
+<kbd><img width="1063" height="878" alt="step1 screenshot" src="https://github.com/user-attachments/assets/cffd8a70-0608-4a4c-920c-df2224a519dc" /></kbd>
 
 
 ## Step 2: Enter the Mapping Predicates
@@ -34,13 +34,14 @@ Enter the profile name, description, and if desired, manually update the created
 Enter the file name, version, and description.  Then enter the URL of the origin file.  The URL should point to a valid SKOS file containing the mapping predicates for the profile.  
 
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180476169-767da097-b6b0-4413-80b1-64aa634f18ba.png)</kbd>
+<kbd><img width="1063" height="790" alt="step2 screenshot" src="https://github.com/user-attachments/assets/1d9643bb-0f75-4c53-a2b0-a449c23ab0f8" /></kbd>
+
 
 After entering the URL of the origin, click the "Fetch" button to retrieve the list of predicates.
 
 The list of predicates found in the SKOS file will be displayed beneath the URL.  Select the predicate that indicates the strongest possible match between two properties from the list of available predicates.  The value selected here will be used when adding synthetic properties to the spine.
 
-<kbd>![image](https://user-images.githubusercontent.com/2940423/180476734-fbfb362c-b669-4a06-9249-b0adb69eedc0.png)</kbd>
+<kbd><img width="785" height="388" alt="step2_predicates_list" src="https://github.com/user-attachments/assets/33d3f758-253f-40bf-977d-ab0da8a3aeb6" /></kbd>
 
 Click "Next"
 
